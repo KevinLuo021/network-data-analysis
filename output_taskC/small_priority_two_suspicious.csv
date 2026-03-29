@@ -1,0 +1,16 @@
+node_id,username,degree,suspicious_neighbor_count,suspicious_weight_sum,min_distance_to_suspicious,inverse_distance,priority_score
+604,Tagishsimon,366,1,2.0,1.0,1.0,76.2
+201,Dipsacus fullonum,230,0,0.0,2.0,0.5,46.5
+349,Jura1,212,0,0.0,2.0,0.5,42.900000000000006
+411,Matěj Suchánek,138,0,0.0,2.0,0.5,28.1
+435,MisterSynergy,118,1,1.0,1.0,1.0,26.1
+370,Larske,106,0,0.0,2.0,0.5,21.700000000000003
+385,Luitzen,42,1,1.0,1.0,1.0,10.9
+627,TomT0m,52,0,0.0,2.0,0.5,10.9
+214,Edgars2007,50,0,0.0,2.0,0.5,10.5
+488,Pasleim,49,0,0.0,2.0,0.5,10.3
+645,VIGNERON,49,0,0.0,2.0,0.5,10.3
+92,Andrew Gray,47,0,0.0,2.0,0.5,9.9
+335,Jheald,47,0,0.0,2.0,0.5,9.9
+311,Infovarius,47,0,0.0,2.0,0.5,9.9
+147,Bouzinac,46,0,0.0,2.0,0.5,9.700000000000001

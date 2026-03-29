@@ -1,0 +1,4 @@
+editor_1,editor_1_username,editor_1_degree,editor_2,editor_2_username,editor_2_degree,path_exists,distance,path,num_exposed_neighbors,total_weight_to_neighbors,risk_score,plausibility_not_propagated,dataset
+1824,Alexander Roumega,1,409,190.188.79.55,1,True,2.0,"[1824, 2580, 409]",1,3.0,5.5,0.15384615384615385,large
+912,Anonymous_username_155,4,204,1980fast,1,True,4.0,"[912, 3620, 2728, 1846, 204]",5,5.0,8.5,0.10526315789473684,medium
+654,Vitplister,0,114,Ark25,1,False,inf,,1,1.0,1.5,0.4,small

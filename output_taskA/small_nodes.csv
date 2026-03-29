@@ -1,0 +1,706 @@
+node_id,username,comment_count,thread_count,page_count,degree
+0,-,1,1,1,4
+1,--,1,1,1,2
+2,-revi,1,1,1,1
+3,105.98.11.240,1,1,1,2
+4,109.91.21.179,1,1,1,1
+5,123,2,2,1,2
+6,129.13.72.197,2,2,1,3
+7,145.254.187.169,1,1,1,1
+8,147.142.63.186,1,1,1,2
+9,147.142.76.28,1,1,1,1
+10,151.224.239.219,1,1,1,1
+11,165.225.202.193,1,1,1,1
+12,175.158.45.134,1,1,1,2
+13,176.198.212.216,1,1,1,2
+14,176.198.214.53,1,1,1,1
+15,178.201.237.185,1,1,1,1
+16,178.7.47.58,1,1,1,4
+17,181.12.31.116,1,1,1,0
+18,190.139.216.64,1,1,1,2
+19,190.226.77.162,1,1,1,2
+20,190.231.100.40,1,1,1,1
+21,190.231.103.187,1,1,1,2
+22,190.31.204.3,1,1,1,0
+23,190.31.204.96,1,1,1,2
+24,190.31.205.42,1,1,1,1
+25,195.221.138.38,1,1,1,2
+26,195.32.95.24,1,1,1,1
+27,1997kB,1,1,1,0
+28,2.245.11.89,1,1,1,2
+29,2001:A62:80C:E201:70D7:D33E:1253:3E70,1,1,1,2
+30,217.117.125.83,1,1,1,1
+31,2401:4900:3148:4A80:508A:3D33:65CF:BFA8,1,1,1,1
+32,2600:1700:CE91:6010:AD7C:637E:2781:A67A,1,1,1,3
+33,2A01:E34:EF8C:95E0:5DF7:8CCE:6AB8:5AC2,1,1,1,2
+34,2le2im-bdc,45,45,16,16
+35,31.168.180.89,1,1,1,0
+36,37.201.29.101,1,1,1,1
+37,37.201.29.61,1,1,1,1
+38,37.201.30.22,1,1,1,2
+39,37.201.30.50,1,1,1,1
+40,4ing,2,2,2,4
+41,77.179.61.171,1,1,1,2
+42,77.180.23.13,1,1,1,1
+43,80.135.58.218,1,1,1,1
+44,84.187.215.195,1,1,1,2
+45,84.57.193.85,1,1,1,4
+46,85.179.115.121,1,1,1,2
+47,85.180.29.96,1,1,1,1
+48,92.156.193.193,1,1,1,2
+49,92.226.171.245,1,1,1,2
+50,92.229.165.74,1,1,1,1
+51,92.230.138.218,1,1,1,1
+52,92.74.30.62,1,1,1,2
+53,92.74.65.31,1,1,1,2
+54,92.75.203.164,1,1,1,1
+55,92.75.209.157,1,1,1,2
+56,95.222.168.248,1,1,1,1
+57,96.250.12.53,1,1,1,2
+58,99of9,14,14,7,13
+59,A09090091,1,1,1,2
+60,A1,1,1,1,1
+61,AKibombo,1,1,1,1
+62,ASammour,1,1,1,1
+63,Abductive,1,1,1,1
+64,Abián,1,1,1,1
+65,Aced,1,1,1,1
+66,Achim Raschka,3,3,3,6
+67,Adithyak1997,1,1,1,2
+68,Afeef,2,2,1,1
+69,Afernand74,1,1,1,1
+70,Afnecors,1,1,1,1
+71,Aftabuzzaman,5,5,5,5
+72,Ah3kal,1,1,1,2
+73,Ahmad252,1,1,1,1
+74,Ahoerstemeier,1,1,1,1
+75,Ainali,8,8,6,7
+76,Airon90,14,14,10,11
+77,Akbarali,6,6,6,3
+78,Alaf2,1,1,1,1
+79,Albertoleoncio,2,2,2,1
+80,Albertus Aditya,1,1,1,1
+81,Alex Blokha,2,2,2,2
+82,Alexasteinbrueck,1,1,1,1
+83,Alexjorm,3,3,1,1
+84,Alexmar983,2,2,2,4
+85,Alina data,3,3,3,3
+86,Alphama,4,4,3,2
+87,Alphos,3,3,3,5
+88,Amadalvarez,9,9,6,6
+89,Amqui,3,3,2,2
+90,Andber08,1,1,1,1
+91,Andrawaag,1,1,1,5
+92,Andrew Gray,57,57,32,47
+93,Andrew J.Kurbiko,1,1,1,1
+94,Anntinomy,1,1,1,1
+95,Anonymous_username_359,1,1,1,2
+96,Anonymous_username_360,1,1,1,2
+97,Anonymous_username_361,1,1,1,1
+98,Anonymous_username_362,1,1,1,2
+99,Anonymous_username_363,1,1,1,2
+100,Anonymous_username_364,1,1,1,2
+101,Anonymous_username_365,1,1,1,1
+102,Anonymous_username_995,1,1,1,2
+103,Anonymous_username_996,1,1,1,2
+104,AnselmiJuan,1,1,1,1
+105,Anthere,1,1,1,3
+106,AntisocialRyan,3,3,3,2
+107,AntonTarasenko,2,2,1,3
+108,Antoni1626,1,1,1,2
+109,Antón Francho,1,1,1,1
+110,Anvilaquarius,5,5,4,8
+111,Aram,1,1,1,1
+112,Arch2all,1,1,1,1
+113,Arjunaraoc,1,1,1,1
+114,Ark25,1,1,1,1
+115,Arlo Barnes,2,2,2,1
+116,Arnaugir,1,1,1,1
+117,Arpyia,1,1,1,2
+118,Artix Kreiger,5,5,3,4
+119,Aschroet,3,3,3,4
+120,Astur,1,1,1,2
+121,Atlasowa,2,2,2,2
+122,Atopus,1,1,1,2
+123,Aximem,1,1,1,2
+124,Ayack,11,11,10,8
+125,Azgar,1,1,1,1
+126,BCU MSS BDC,1,1,1,2
+127,BOT-Twm Crys,1,1,1,3
+128,Back ache,1,1,1,1
+129,Balû,1,1,1,1
+130,Bblanckemane,1,1,1,2
+131,Bcoh,2,2,1,1
+132,Beireke1,1,1,1,1
+133,Beleg Tâl,1,1,1,1
+134,Bella Situazione,2,2,1,4
+135,Belwine,1,1,1,1
+136,Bencemac,3,3,3,3
+137,Bennylin,2,2,1,2
+138,Benoit Rochon,8,8,6,9
+139,Betterknower,1,1,1,1
+140,Bigbossfarin,7,7,5,9
+141,Bilalox01,3,3,3,3
+142,Bilbo40,1,1,1,3
+143,Bitofdust,1,1,1,1
+144,Bjohas,1,1,1,2
+145,Bluerasberry,1,1,1,2
+146,Bodhisattwa,2,2,2,2
+147,Bouzinac,144,144,39,46
+148,Bovlb,2,2,1,5
+149,Boxed,1,1,1,1
+150,Broichmore,1,1,1,1
+151,Broken chords,1,1,1,1
+152,BrownHairedGirl,1,1,1,1
+153,Burrobert,1,1,1,1
+154,Calliopejen1,1,1,1,1
+155,CalvinBall,6,6,5,8
+156,CamelCaseNick,1,1,1,2
+157,Camillu87,1,1,1,2
+158,CanadianCodhead,1,1,1,2
+159,Carlinmack,1,1,1,1
+160,Carlobia,1,1,1,1
+161,Cavernia,2,2,2,2
+162,Celestinesucess,1,1,1,3
+163,CennoxX,1,1,1,1
+164,Chidgk1,3,3,2,3
+165,Christian Ferrer,13,13,10,6
+166,ChristianKl,17,17,12,13
+167,ChristianSW,2,2,1,2
+168,Christoph Braun,2,2,1,1
+169,Circeus,1,1,1,2
+170,Clements.UWLib,2,2,2,1
+171,Clifflandis,5,5,3,3
+172,Clifford Anderson,1,1,1,1
+173,Conny,4,4,2,2
+174,Crazy1880,2,2,1,2
+175,Crochet.david,1,1,1,1
+176,Cuidro,1,1,1,1
+177,Czar,3,3,3,1
+178,D Wells,1,1,1,3
+179,D1gggg,22,22,7,21
+180,Daanvr,1,1,1,2
+181,Daehan,1,1,1,1
+182,Dagrenzer,1,1,1,1
+183,Daniel Mietchen,45,45,19,26
+184,Danyaljj,1,1,1,1
+185,Darcy Quesnel,1,1,1,1
+186,DarwIn,1,1,1,1
+187,Data Gamer,10,10,4,7
+188,Datawiki30,3,3,2,3
+189,Davidpar,3,3,3,3
+190,Dcheney,1,1,1,1
+191,Dealerofsalvation,1,1,1,2
+192,Debenben,1,1,1,2
+193,Deborahjay,5,5,5,3
+194,DellaCG,2,2,1,2
+195,Denny,1,1,1,2
+196,Destokado,1,1,1,1
+197,DevXen,1,1,1,1
+198,Dichter,1,1,1,1
+199,Diego (WMF),2,2,2,2
+200,Diegodlh,1,1,1,1
+201,Dipsacus fullonum,519,519,20,230
+202,Dirac,4,4,3,4
+203,Divudi85,2,2,1,1
+204,Doc Taxon,18,18,12,10
+205,Docuracy,1,1,1,1
+206,Dominic,1,1,1,3
+207,Doraemonplus,1,1,1,2
+208,DrThneed,5,5,4,2
+209,Dragons flight,1,1,1,1
+210,Dread83,1,1,1,1
+211,EU explained,1,1,1,3
+212,Ecritures,3,3,3,3
+213,Edgar181,1,1,1,1
+214,Edgars2007,70,70,18,50
+215,EdoAug,1,1,1,3
+216,Edoderoo,3,3,3,6
+217,Einar Myre,1,1,1,3
+218,Elisardojm,1,1,1,1
+219,Ellywa,1,1,1,2
+220,Elya,10,10,8,8
+221,Emijenne,1,1,1,0
+222,Emijrp,1,1,1,0
+223,EncycloABC,2,2,2,3
+224,EnemyOfTheState,1,1,1,1
+225,Envlh,2,2,2,8
+226,Enzino,1,1,1,1
+227,Epìdosis,45,45,23,17
+228,Erfurth,2,2,2,2
+229,Esh77,1,1,1,1
+230,Esia1688,3,3,1,5
+231,Esquilo,2,2,2,2
+232,Estopedist1,1,1,1,2
+233,EvK,1,1,1,1
+234,EvaSeidlmayer,2,2,1,4
+235,Evad37,1,1,1,3
+236,Evolution and evolvability,10,10,8,5
+237,Exoped,1,1,1,2
+238,FabC,3,3,2,4
+239,FactoProphyl,1,1,1,2
+240,Fayenatic london,1,1,1,3
+241,Fences and windows,1,1,1,2
+242,Ferviri,1,1,1,2
+243,Fidoez,1,1,1,1
+244,Floatingpurr,1,1,1,1
+245,Flor WMCH,1,1,1,1
+246,Florentyna,7,7,2,4
+247,Fnielsen,3,3,2,3
+248,Fractaler,1,1,1,3
+249,Fralambert,7,7,6,5
+250,Frayae,2,2,2,2
+251,Frlgin,1,1,1,1
+252,Frog23,2,2,1,2
+253,Fructibus,1,1,1,1
+254,Fusanari Shimizu,2,2,2,3
+255,Fuzheado,1,1,1,1
+256,GPSLeo,3,3,3,3
+257,Galopax,1,1,1,2
+258,Gamaliel,4,4,4,4
+259,Gauri,1,1,1,1
+260,Geogast,7,7,6,3
+261,GerardM,17,17,10,14
+262,Gettinwikiwidit,9,9,2,7
+263,Ghilt,1,1,1,4
+264,Ghuron,1,1,1,2
+265,Gikü,1,1,1,0
+266,GiordanoArman,3,3,1,2
+267,Gittenburg,1,1,1,1
+268,Glennznl,1,1,1,2
+269,Gnrc,1,1,1,1
+270,Goldmund100,1,1,1,1
+271,Gopala Krishna A,1,1,1,1
+272,Gordibach,1,1,1,1
+273,Goultard59,1,1,1,1
+274,GreenC,3,3,3,2
+275,Grouah,1,1,1,2
+276,GualdimG,11,11,5,1
+277,Gutsul,1,1,1,1
+278,H4stings,1,1,1,1
+279,HYanWong,4,4,4,5
+280,Habst,1,1,1,2
+281,Hadassahlove,1,1,1,1
+282,Hadi,2,2,2,1
+283,Ham II,2,2,2,2
+284,HandsomeBoy,3,3,3,3
+285,Hannes Röst,3,3,1,5
+286,Hannolans,2,2,2,2
+287,Hebejebelus,1,1,1,1
+288,HenkvD,1,1,1,3
+289,Herzi Pinki,4,4,4,5
+290,Hiperterminal,1,1,1,1
+291,Hippokrene,2,2,2,2
+292,Hispano76,5,5,4,4
+293,Hiàn,1,1,1,1
+294,Hjart,2,2,2,5
+295,Hl,3,3,2,4
+296,Hogü-456,1,1,1,1
+297,Hoo man,2,2,2,4
+298,Horcrux,1,1,1,2
+299,Hsivonen,1,1,1,2
+300,HughLilly,2,2,1,3
+301,Huldra,1,1,1,1
+302,Hundsrose,3,3,2,5
+303,Husky,2,2,2,3
+304,Hwem,1,1,1,3
+305,I wonder if someone's been doing maintenance work on this before.,1,1,1,3
+306,Ianlopez1115,1,1,1,1
+307,Ideawipik,1,1,1,1
+308,Idylh,1,1,1,1
+309,ImreSamu,1,1,1,2
+310,Inductiveload,9,9,5,6
+311,Infovarius,60,60,33,47
+312,Infrastruktur,5,5,4,5
+313,Innisfree987,1,1,1,1
+314,Innocent bystander,10,10,8,9
+315,Islahaddow,1,1,1,3
+316,Itcfangye,1,1,1,1
+317,Iwan.Aucamp,3,3,1,0
+318,Izno,1,1,1,2
+319,J budissin,1,1,1,2
+320,JJBullet,1,1,1,1
+321,Jagseer S Sidhu,1,1,1,1
+322,Jamez42,1,1,1,2
+323,Jamzze,1,1,1,2
+324,Jan.zhouf,2,2,2,1
+325,Jane023,4,4,4,3
+326,Janezdrilc,2,2,2,2
+327,Jarekt,25,25,18,12
+328,Jason.nlw,3,3,3,2
+329,Jc86035,5,5,4,5
+330,Jcornelius,4,4,4,4
+331,Jean-Frédéric,6,6,5,6
+332,JerryL2017,1,1,1,1
+333,Jetam2,1,1,1,2
+334,Jhawkinson,1,1,1,2
+335,Jheald,60,60,23,47
+336,Jklamo,26,26,19,25
+337,Jmogs,1,1,1,1
+338,Jneubert,2,2,2,4
+339,John Cummings,11,11,9,9
+340,Jollywatt,1,1,1,2
+341,Jon Harald Søby,1,1,1,1
+342,Jona,1,1,1,2
+343,Jonathan Groß,1,1,1,1
+344,Jsamwrites,7,7,7,6
+345,Jsoenyun,1,1,1,1
+346,Juandev,7,7,5,3
+347,Julia.athen,1,1,1,1
+348,Jupitus Smart,1,1,1,3
+349,Jura1,446,446,59,212
+350,KRLS,1,1,1,1
+351,KaMan,1,1,1,1
+352,Kaizenify,1,1,1,1
+353,Kaldari,1,1,1,2
+354,Kanashimi,1,1,1,1
+355,Katpatuka,1,1,1,1
+356,KayaNatsumi,1,1,1,2
+357,Kghbln,2,2,1,2
+358,Kimdime,4,4,3,4
+359,Kirilloparma,1,1,1,1
+360,Kolja21,1,1,1,1
+361,Korg,4,4,3,8
+362,Kotz,1,1,1,1
+363,Kozuch,2,2,2,1
+364,Krassotkin,1,1,1,1
+365,Krauss,1,1,1,2
+366,Ksarasola,1,1,1,2
+367,LD,3,3,3,3
+368,LZia (WMF),1,1,1,3
+369,Ladsgroup,1,1,1,2
+370,Larske,170,170,39,106
+371,Le-sens-commun,1,1,1,1
+372,Lea Lacroix (WMDE),2,2,2,6
+373,Lepticed7,1,1,1,2
+374,Levana Taylor,4,4,3,4
+375,Libcuri,1,1,1,1
+376,Lirazelf,1,1,1,2
+377,Liuxinyu970226,1,1,1,1
+378,Llywelyn2000,5,5,5,7
+379,Lombres,1,1,1,1
+380,Loominade,4,4,4,5
+381,Lothur,1,1,1,1
+382,LucaBiondi,1,1,1,1
+383,Lucas Werkmeister (WMDE),2,2,2,8
+384,Luckyz,10,10,9,8
+385,Luitzen,55,55,6,42
+386,Luky001,1,1,1,1
+387,Lydia Pintscher (WMDE),2,2,2,11
+388,M2545,4,4,3,4
+389,MB-one,1,1,1,0
+390,MBH,1,1,1,1
+391,MKar,1,1,1,1
+392,MMA Kid,1,1,1,0
+393,Mad melone,1,1,1,2
+394,Mahdimoqri,2,2,1,4
+395,Mahir256,27,27,20,27
+396,Mahmudmasri,1,1,1,0
+397,Maksim L.,1,1,1,3
+398,Malte Hübner,1,1,1,1
+399,Manu1400,2,2,2,2
+400,Marbot,1,1,1,1
+401,Marcmiquel,1,1,1,1
+402,MargaretRDonald,19,19,10,9
+403,MarioGom,2,2,2,3
+404,Markus Bärlocher,3,3,1,1
+405,Marsupium,7,7,6,7
+406,MartinPoulter,12,12,8,12
+407,MassiveEartha,1,1,1,0
+408,Masssly,3,3,3,2
+409,Mataopen,1,1,1,1
+410,Mateusz Konieczny,1,1,1,1
+411,Matěj Suchánek,224,224,37,138
+412,Mauricio V. Genta,1,1,1,1
+413,Mbch331,3,3,2,2
+414,McSearch,5,5,4,4
+415,Mcptrad,1,1,1,1
+416,Mdmahir,3,3,2,1
+417,Mduvekot,1,1,1,3
+418,MechQuester,4,4,3,4
+419,MechQuesterBot,1,1,1,1
+420,Meingbg,1,1,1,1
+421,Meisam,1,1,1,1
+422,Melmann,1,1,1,1
+423,Memoriav-bdc,5,5,2,3
+424,Metrophil,1,1,1,1
+425,Mfchris84,8,8,7,7
+426,MichaelMBerlin,1,1,1,0
+427,MichaelSchoenitzer,1,1,1,2
+428,Michaelgraaf,1,1,1,0
+429,Micru,8,8,6,9
+430,Mike Peel,15,15,14,13
+431,Mikey641,11,11,6,11
+432,Mill 1,5,5,3,3
+433,Mippzon,3,3,2,4
+434,Miraclepine,5,5,4,3
+435,MisterSynergy,183,183,49,118
+436,Mitsubayashi13,1,1,1,1
+437,Moebeus,1,1,1,3
+438,Mohammad,1,1,1,2
+439,Mohammad Hijjawi,5,5,4,6
+440,Molarus,1,1,1,5
+441,Montanit,1,1,1,1
+442,MoonyTheDwarf,1,1,1,2
+443,Mr. Ibrahem,1,1,1,1
+444,Mtmlan84,1,1,1,1
+445,Multichill,14,14,10,16
+446,Myst,1,1,1,1
+447,Mzajac,2,2,1,2
+448,Máté,2,2,2,2
+449,NMaia,9,9,8,7
+450,Naseweis520,1,1,1,1
+451,Nashona,1,1,1,1
+452,Nat965,1,1,1,1
+453,Nate Wessel,1,1,1,1
+454,Naveenpf,2,2,2,3
+455,NavinoEvans,2,2,2,2
+456,Nenntmichruhigip,1,1,1,0
+457,Nesnera,1,1,1,1
+458,Newt713,3,3,3,5
+459,Nicereddy,5,5,4,3
+460,NicoV,1,1,1,1
+461,Nikki,18,18,8,23
+462,Nikoladelikatesla,1,1,1,1
+463,Nikolay Komarov,1,1,1,0
+464,Niterurea,1,1,1,1
+465,NoInkling,1,1,1,1
+466,Nonoumasy,5,5,2,4
+467,NoonIcarus,1,1,1,1
+468,NotARabbit,1,1,1,1
+469,Noux,1,1,1,2
+470,Nstrc,5,5,1,1
+471,Nthep,1,1,1,1
+472,Oa01,1,1,1,3
+473,Ogmios,2,2,2,1
+474,Olaniyan Olushola,1,1,1,2
+475,Olea,7,7,4,7
+476,OneMusicDream,1,1,1,3
+477,Ontweso,1,1,1,3
+478,Oravrattas,14,14,6,17
+479,Oronsay,1,1,1,1
+480,Ortisa,1,1,1,1
+481,Outriggr,1,1,1,2
+482,PKM,13,13,12,13
+483,PPEscientist,1,1,1,1
+484,Pablohn6,1,1,1,1
+485,Pablísima,1,1,1,1
+486,Pamputt,4,4,4,4
+487,Pandabear de,2,2,2,1
+488,Pasleim,57,57,18,49
+489,Paucabot,6,6,6,6
+490,Pere prlpz,4,4,4,4
+491,Perohanych,4,4,4,5
+492,Peteforsyth,2,2,1,2
+493,Peter James,1,1,1,2
+494,Peter coxhead,1,1,1,5
+495,Petermr,2,2,1,5
+496,Philshem,2,2,2,2
+497,Phoebe,2,2,2,3
+498,Piecesofuk,5,5,5,5
+499,Pietro,1,1,1,1
+500,Pigsonthewing,81,81,39,39
+501,Pintoch,2,2,1,4
+502,Piotrus,5,5,4,3
+503,Pmt,36,36,23,17
+504,PokestarFan,3,3,2,3
+505,Popperipopp,4,4,4,4
+506,Prometheus720,1,1,1,1
+507,Pyfisch,1,1,1,0
+508,QZanden,23,23,7,22
+509,QueryBeginner,1,1,1,2
+510,Quesotiotyo,5,5,5,5
+511,Quimper200,2,2,2,3
+512,RAN,1,1,1,1
+513,Raccoon-sw,1,1,1,1
+514,Rachel Helps (BYU),1,1,1,1
+515,Rachmat04,3,3,3,3
+516,Ralfalfa83,1,1,1,2
+517,Rampion,1,1,1,2
+518,Rasinj,1,1,1,1
+519,Raymond,1,1,1,2
+520,Rboatright,1,1,1,3
+521,Realworldobject,2,2,2,3
+522,Reason&#38;Squalor,2,2,1,2
+523,Recherchedienst,1,1,1,2
+524,Redalert2fan,2,2,2,2
+525,Reem Al-Kashif,3,3,3,4
+526,Remi Mathis,1,1,1,1
+527,Renamerr,2,2,2,2
+528,Renessaince,2,2,2,4
+529,René La contemporaine,1,1,1,1
+530,Reseletti,1,1,1,1
+531,RexxS,2,2,2,4
+532,Richard Arthur Norton (1958- ),2,2,2,1
+533,Richirikken,2,2,2,2
+534,Ricky81682,1,1,1,1
+535,Rjlabs,1,1,1,0
+536,Rob Lowe - Smartify,1,1,1,1
+537,Robby,1,1,1,7
+538,Robertsilen,7,7,5,3
+539,Robin van der Vliet,3,3,3,5
+540,Robotje,1,1,1,1
+541,Roland45,2,2,2,1
+542,Romulanus,2,2,2,1
+543,Rotideypoc41352,1,1,1,2
+544,Rotpunkt,2,2,2,5
+545,Roy17,1,1,1,1
+546,Rrrrraaaa,1,1,1,3
+547,RémyPHP,1,1,1,1
+548,S.A. Julio,3,3,3,2
+549,S.ann.adams,1,1,1,1
+550,S2rapoport,1,1,1,1
+551,SAPA bdc,1,1,1,2
+552,Sabbut,1,1,1,1
+553,Sadads,3,3,3,3
+554,Sahaquiel9102,2,2,2,3
+555,Salgo60,7,7,6,5
+556,Sander.v.Ginkel,1,1,1,3
+557,Sannita,1,1,1,1
+558,Saqib,1,1,1,1
+559,Scarabocchio,1,1,1,2
+560,Schlurcher,1,1,1,1
+561,Sdkb,1,1,1,1
+562,Sebastian Wallroth,2,2,2,4
+563,SevenGrader,1,1,1,1
+564,SharkD,17,17,3,11
+565,Shinnin,13,13,7,17
+566,Shisma,12,12,10,10
+567,Shushugah,1,1,1,1
+568,Shyamal,1,1,1,1
+569,Sic19,1,1,1,2
+570,Silanoc,1,1,1,1
+571,Silva Selva,1,1,1,3
+572,Sima shimony,1,1,1,0
+573,Simon Villeneuve,26,26,20,14
+574,SixTwoEight,1,1,1,2
+575,Sjoerddebruin,10,10,7,13
+576,Skakkle,2,2,1,3
+577,Sky xe,2,2,2,5
+578,SlimVirgin,1,1,1,2
+579,Slowking4,1,1,1,7
+580,Smalyshev (WMF),8,8,7,10
+581,Snaevar,1,1,1,1
+582,Snipre,1,1,1,0
+583,So9q,9,9,2,9
+584,Solidest,2,2,2,2
+585,Sophivorus,1,1,1,1
+586,Sovxx,1,1,1,1
+587,Sphilbrick,1,1,1,2
+588,Spinster,10,10,9,10
+589,Ssola,1,1,1,1
+590,StanProg,2,2,2,1
+591,Staph aureus,1,1,1,2
+592,Steak,54,54,25,30
+593,Stefan Kühn,1,1,1,2
+594,Steffenschneider123,1,1,1,2
+595,Strainu,1,1,1,2
+596,Strakhov,13,13,10,9
+597,Streetmathematician,2,2,1,5
+598,Succu,10,10,8,21
+599,Suisui,1,1,1,0
+600,Susannaanas,2,2,2,2
+601,Swicher,2,2,1,2
+602,Syced,8,8,7,7
+603,Symac,2,2,2,2
+604,Tagishsimon,831,831,49,366
+605,Takhirgeran Umar,1,1,1,2
+606,Tcp-ip,1,1,1,2
+607,Tdombos,1,1,1,1
+608,Techtonik,1,1,1,1
+609,Tennii,1,1,1,1
+610,Tetizeraz,1,1,1,1
+611,Thadguidry,1,1,1,1
+612,Thatoneweirdwikier,1,1,1,1
+613,The Magical Septicorn,1,1,1,2
+614,TheDJ,1,1,1,3
+615,TheFireBender,1,1,1,0
+616,Theklan,31,31,22,15
+617,Theredproject,1,1,1,3
+618,Thibaut120094,2,2,2,2
+619,Thibdx,1,1,1,1
+620,ThorbenDahlNrk,1,1,1,3
+621,Thsmi002,1,1,1,1
+622,Tinker Bell,1,1,1,0
+623,Titodutta,1,1,1,1
+624,Tkarcher,6,6,5,9
+625,Tobias1984,6,6,4,7
+626,Tom.Reding,1,1,1,2
+627,TomT0m,78,78,24,52
+628,Tomastvivlaren,1,1,1,3
+629,Totodu74,2,2,2,4
+630,Touam,4,4,4,2
+631,Tounoki,1,1,1,2
+632,Tpt,1,1,1,3
+633,TrWd2,1,1,1,1
+634,Trade,14,14,13,4
+635,Trilotat,41,41,21,10
+636,Tsaorin,2,2,2,2
+637,Tubezlob,8,8,8,8
+638,Tuga1143,1,1,1,2
+639,TweetsFactsAndQueries,40,40,24,46
+640,U+1F360,1,1,1,1
+641,UV,1,1,1,2
+642,Underbar dk,1,1,1,1
+643,Underlying lk,6,6,4,6
+644,User000name,1,1,1,1
+645,VIGNERON,48,48,19,49
+646,Vahurzpu,3,3,2,4
+647,ValterVB,24,24,18,27
+648,Vaticidalprophet,1,1,1,3
+649,Vdelavenne,2,2,2,3
+650,Vincent Tep,1,1,1,2
+651,Vis M,1,1,1,1
+652,Vishvas vasuki,1,1,1,0
+653,Visite fortuitement prolongée,5,5,4,3
+654,Vitplister,1,1,1,0
+655,Vladimir Alexiev,5,5,2,10
+656,Vojtěch Dostál,10,10,9,15
+657,Vort,3,3,2,7
+658,Walkerma,2,2,2,3
+659,Wallacegromit1,1,1,1,1
+660,Waterced,1,1,1,2
+661,Watty62,2,2,2,1
+662,Wdrupal,1,1,1,1
+663,Wesalius,4,4,3,8
+664,WikiJunkie,5,5,3,4
+665,Wikidelo,1,1,1,2
+666,Wikinaut,1,1,1,1
+667,Wikipeter-HH,1,1,1,1
+668,Wittylama,2,2,2,4
+669,Wolbo,15,15,12,12
+670,Wostr,2,2,2,3
+671,Wsslr,1,1,1,1
+672,XXN,3,3,2,5
+673,Xaris333,38,38,21,16
+674,Xmlizer,1,1,1,2
+675,Yair rand,5,5,3,5
+676,YanikB,5,5,4,4
+677,YoavR,7,7,6,8
+678,Yupik,1,1,1,1
+679,Zabe,1,1,1,1
+680,Zache,6,6,6,4
+681,Zanimum,3,3,3,4
+682,Zulu55,1,1,1,0
+683,billinghurst,2,2,2,2
+684,clickhere21,1,1,1,2
+685,"item
+}} --",1,1,1,2
+686,"} 
+
+} 
+
+
+Thank you if someone can help me:)
+ SO",1,1,1,2
+687,Ελλίντερεστ,1,1,1,1
+688,Π π π,1,1,1,2
+689,Милан Јелисавчић,1,1,1,0
+690,Сидик из ПТУ,2,2,1,2
+691,Шмурак,1,1,1,3
+692,ԱշոտՏՆՂ,5,5,4,7
+693,ויקיג&#39;אנקי,5,5,4,7
+694,סיני.ר,1,1,1,2
+695,علاء الدين,1,1,1,1
+696,大诺史,1,1,1,2
+697,軽快,1,1,1,1

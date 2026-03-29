@@ -1,0 +1,5 @@
+cell_id,route_found,total_length_km,error_m,start_node,route_type,search_stage,n_spurs,spur_lengths_one_way_m,safe_core_quantile
+0,True,41.99905489412733,0.9451058726699557,27480804,base_plus_one_spur,stage1_early_stop,1,[5523.420205515626],0.35
+1,True,41.999977885130235,0.02211486976739252,26668072,base_plus_one_spur,stage1_early_stop,1,[4746.135728763743],0.35
+2,True,41.999295221151726,0.7047788482741453,561428089,base_plus_one_spur,stage1_early_stop,1,[32.120575523125915],0.35
+3,True,41.99972691097393,0.27308902606455376,7050583731,base_plus_one_spur,stage1_early_stop,1,[2093.084043601663],0.35

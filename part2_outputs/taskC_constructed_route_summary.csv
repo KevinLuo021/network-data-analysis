@@ -1,0 +1,5 @@
+cell_id,route_found,total_length_km,error_m,start_node,route_type,n_spurs,spur_lengths_one_way_m,safe_core_quantile
+0,False,,,,,,,
+1,False,,,,,,,
+2,False,,,,,,,
+3,False,,,,,,,

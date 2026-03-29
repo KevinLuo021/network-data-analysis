@@ -1,0 +1,1899 @@
+source,target,source_username,target_username,weight,shared_context_count
+0,482,-,PKM,1,1
+0,201,-,Dipsacus fullonum,1,1
+0,349,-,Jura1,1,1
+0,604,-,Tagishsimon,1,1
+1,554,--,Sahaquiel9102,1,1
+1,370,--,Larske,1,1
+2,435,-revi,MisterSynergy,1,1
+3,356,105.98.11.240,KayaNatsumi,1,1
+3,201,105.98.11.240,Dipsacus fullonum,1,1
+4,370,109.91.21.179,Larske,1,1
+5,411,123,Matěj Suchánek,1,1
+5,565,123,Shinnin,1,1
+6,52,129.13.72.197,92.74.30.62,1,1
+6,604,129.13.72.197,Tagishsimon,1,1
+6,54,129.13.72.197,92.75.203.164,1,1
+7,435,145.254.187.169,MisterSynergy,1,1
+8,55,147.142.63.186,92.75.209.157,1,1
+8,370,147.142.63.186,Larske,1,1
+9,604,147.142.76.28,Tagishsimon,1,1
+10,604,151.224.239.219,Tagishsimon,1,1
+11,627,165.225.202.193,TomT0m,1,1
+12,230,175.158.45.134,Esia1688,1,1
+12,201,175.158.45.134,Dipsacus fullonum,1,1
+13,604,176.198.212.216,Tagishsimon,1,1
+13,349,176.198.212.216,Jura1,1,1
+14,604,176.198.214.53,Tagishsimon,1,1
+15,604,178.201.237.185,Tagishsimon,1,1
+16,45,178.7.47.58,84.57.193.85,1,1
+16,627,178.7.47.58,TomT0m,1,1
+16,604,178.7.47.58,Tagishsimon,1,1
+16,92,178.7.47.58,Andrew Gray,1,1
+18,201,190.139.216.64,Dipsacus fullonum,1,1
+18,311,190.139.216.64,Infovarius,1,1
+19,147,190.226.77.162,Bouzinac,1,1
+19,23,190.226.77.162,190.31.204.96,1,1
+20,311,190.231.100.40,Infovarius,1,1
+21,604,190.231.103.187,Tagishsimon,1,1
+21,349,190.231.103.187,Jura1,1,1
+23,147,190.31.204.96,Bouzinac,1,1
+24,201,190.31.205.42,Dipsacus fullonum,1,1
+25,604,195.221.138.38,Tagishsimon,1,1
+25,130,195.221.138.38,Bblanckemane,1,1
+26,201,195.32.95.24,Dipsacus fullonum,1,1
+28,604,2.245.11.89,Tagishsimon,1,1
+28,49,2.245.11.89,92.226.171.245,1,1
+29,604,2001:A62:80C:E201:70D7:D33E:1253:3E70,Tagishsimon,1,1
+29,349,2001:A62:80C:E201:70D7:D33E:1253:3E70,Jura1,1,1
+30,604,217.117.125.83,Tagishsimon,1,1
+31,201,2401:4900:3148:4A80:508A:3D33:65CF:BFA8,Dipsacus fullonum,1,1
+32,520,2600:1700:CE91:6010:AD7C:637E:2781:A67A,Rboatright,1,1
+32,604,2600:1700:CE91:6010:AD7C:637E:2781:A67A,Tagishsimon,1,1
+32,201,2600:1700:CE91:6010:AD7C:637E:2781:A67A,Dipsacus fullonum,1,1
+33,631,2A01:E34:EF8C:95E0:5DF7:8CCE:6AB8:5AC2,Tounoki,1,1
+33,604,2A01:E34:EF8C:95E0:5DF7:8CCE:6AB8:5AC2,Tagishsimon,1,1
+34,604,2le2im-bdc,Tagishsimon,24,24
+34,411,2le2im-bdc,Matěj Suchánek,3,3
+34,349,2le2im-bdc,Jura1,8,8
+34,92,2le2im-bdc,Andrew Gray,1,1
+34,385,2le2im-bdc,Luitzen,2,2
+34,370,2le2im-bdc,Larske,3,3
+34,624,2le2im-bdc,Tkarcher,1,1
+34,76,2le2im-bdc,Airon90,1,1
+34,271,2le2im-bdc,Gopala Krishna A,1,1
+34,311,2le2im-bdc,Infovarius,1,1
+34,126,2le2im-bdc,BCU MSS BDC,1,1
+34,645,2le2im-bdc,VIGNERON,3,3
+34,639,2le2im-bdc,TweetsFactsAndQueries,1,1
+34,573,2le2im-bdc,Simon Villeneuve,1,1
+34,201,2le2im-bdc,Dipsacus fullonum,11,11
+34,395,2le2im-bdc,Mahir256,4,4
+36,349,37.201.29.101,Jura1,1,1
+37,604,37.201.29.61,Tagishsimon,1,1
+38,166,37.201.30.22,ChristianKl,1,1
+38,92,37.201.30.22,Andrew Gray,1,1
+39,411,37.201.30.50,Matěj Suchánek,1,1
+40,503,4ing,Pmt,1,1
+40,349,4ing,Jura1,1,1
+40,201,4ing,Dipsacus fullonum,2,2
+40,604,4ing,Tagishsimon,1,1
+41,46,77.179.61.171,85.179.115.121,1,1
+41,435,77.179.61.171,MisterSynergy,1,1
+42,639,77.180.23.13,TweetsFactsAndQueries,1,1
+43,201,80.135.58.218,Dipsacus fullonum,1,1
+44,604,84.187.215.195,Tagishsimon,1,1
+44,411,84.187.215.195,Matěj Suchánek,1,1
+45,627,84.57.193.85,TomT0m,1,1
+45,604,84.57.193.85,Tagishsimon,1,1
+45,92,84.57.193.85,Andrew Gray,1,1
+46,435,85.179.115.121,MisterSynergy,1,1
+47,435,85.180.29.96,MisterSynergy,1,1
+48,604,92.156.193.193,Tagishsimon,1,1
+48,147,92.156.193.193,Bouzinac,1,1
+49,604,92.226.171.245,Tagishsimon,1,1
+50,335,92.229.165.74,Jheald,1,1
+51,604,92.230.138.218,Tagishsimon,1,1
+52,604,92.74.30.62,Tagishsimon,1,1
+53,140,92.74.65.31,Bigbossfarin,1,1
+53,385,92.74.65.31,Luitzen,1,1
+55,370,92.75.209.157,Larske,1,1
+56,435,95.222.168.248,MisterSynergy,1,1
+57,435,96.250.12.53,MisterSynergy,1,1
+57,461,96.250.12.53,Nikki,1,1
+58,604,99of9,Tagishsimon,2,2
+58,183,99of9,Daniel Mietchen,1,1
+58,449,99of9,NMaia,1,1
+58,500,99of9,Pigsonthewing,1,1
+58,370,99of9,Larske,2,2
+58,592,99of9,Steak,1,1
+58,435,99of9,MisterSynergy,1,1
+58,349,99of9,Jura1,6,6
+58,676,99of9,YanikB,1,1
+58,411,99of9,Matěj Suchánek,1,1
+58,402,99of9,MargaretRDonald,2,2
+58,598,99of9,Succu,1,1
+58,201,99of9,Dipsacus fullonum,1,1
+59,349,A09090091,Jura1,1,1
+59,604,A09090091,Tagishsimon,1,1
+60,604,A1,Tagishsimon,1,1
+61,604,AKibombo,Tagishsimon,1,1
+62,604,ASammour,Tagishsimon,1,1
+63,201,Abductive,Dipsacus fullonum,1,1
+64,349,Abián,Jura1,1,1
+65,411,Aced,Matěj Suchánek,1,1
+66,372,Achim Raschka,Lea Lacroix (WMDE),1,1
+66,183,Achim Raschka,Daniel Mietchen,1,1
+66,370,Achim Raschka,Larske,1,1
+66,494,Achim Raschka,Peter coxhead,1,1
+66,598,Achim Raschka,Succu,1,1
+66,645,Achim Raschka,VIGNERON,1,1
+67,461,Adithyak1997,Nikki,1,1
+67,201,Adithyak1997,Dipsacus fullonum,1,1
+68,604,Afeef,Tagishsimon,2,2
+69,604,Afernand74,Tagishsimon,1,1
+70,349,Afnecors,Jura1,1,1
+71,411,Aftabuzzaman,Matěj Suchánek,2,2
+71,645,Aftabuzzaman,VIGNERON,1,1
+71,395,Aftabuzzaman,Mahir256,1,1
+71,349,Aftabuzzaman,Jura1,1,1
+71,604,Aftabuzzaman,Tagishsimon,1,1
+72,349,Ah3kal,Jura1,1,1
+72,488,Ah3kal,Pasleim,1,1
+73,201,Ahmad252,Dipsacus fullonum,1,1
+74,604,Ahoerstemeier,Tagishsimon,1,1
+75,411,Ainali,Matěj Suchánek,2,2
+75,349,Ainali,Jura1,1,1
+75,414,Ainali,McSearch,1,1
+75,500,Ainali,Pigsonthewing,1,1
+75,435,Ainali,MisterSynergy,1,1
+75,201,Ainali,Dipsacus fullonum,2,2
+75,604,Ainali,Tagishsimon,2,2
+76,312,Airon90,Infrastruktur,1,1
+76,349,Airon90,Jura1,1,1
+76,411,Airon90,Matěj Suchánek,5,5
+76,627,Airon90,TomT0m,2,2
+76,488,Airon90,Pasleim,1,1
+76,639,Airon90,TweetsFactsAndQueries,1,1
+76,335,Airon90,Jheald,1,1
+76,604,Airon90,Tagishsimon,2,2
+76,385,Airon90,Luitzen,1,1
+76,201,Airon90,Dipsacus fullonum,3,3
+77,604,Akbarali,Tagishsimon,2,2
+77,627,Akbarali,TomT0m,1,1
+77,201,Akbarali,Dipsacus fullonum,2,2
+78,201,Alaf2,Dipsacus fullonum,1,1
+79,604,Albertoleoncio,Tagishsimon,2,2
+80,370,Albertus Aditya,Larske,1,1
+81,604,Alex Blokha,Tagishsimon,1,1
+81,201,Alex Blokha,Dipsacus fullonum,1,1
+82,604,Alexasteinbrueck,Tagishsimon,1,1
+83,201,Alexjorm,Dipsacus fullonum,3,3
+84,227,Alexmar983,Epìdosis,1,1
+84,411,Alexmar983,Matěj Suchánek,1,1
+84,604,Alexmar983,Tagishsimon,1,1
+84,395,Alexmar983,Mahir256,1,1
+85,604,Alina data,Tagishsimon,2,2
+85,370,Alina data,Larske,2,2
+85,627,Alina data,TomT0m,1,1
+86,604,Alphama,Tagishsimon,2,2
+86,461,Alphama,Nikki,1,1
+87,500,Alphos,Pigsonthewing,1,1
+87,488,Alphos,Pasleim,1,1
+87,214,Alphos,Edgars2007,1,1
+87,431,Alphos,Mikey641,1,1
+87,435,Alphos,MisterSynergy,1,1
+88,435,Amadalvarez,MisterSynergy,1,1
+88,370,Amadalvarez,Larske,2,2
+88,335,Amadalvarez,Jheald,1,1
+88,411,Amadalvarez,Matěj Suchánek,1,1
+88,604,Amadalvarez,Tagishsimon,1,1
+88,201,Amadalvarez,Dipsacus fullonum,3,3
+89,370,Amqui,Larske,2,2
+89,411,Amqui,Matěj Suchánek,1,1
+90,604,Andber08,Tagishsimon,1,1
+91,495,Andrawaag,Petermr,1,1
+91,604,Andrawaag,Tagishsimon,1,1
+91,592,Andrawaag,Steak,1,1
+91,349,Andrawaag,Jura1,1,1
+91,201,Andrawaag,Dipsacus fullonum,1,1
+92,315,Andrew Gray,Islahaddow,1,1
+92,349,Andrew Gray,Jura1,12,12
+92,311,Andrew Gray,Infovarius,2,2
+92,488,Andrew Gray,Pasleim,3,3
+92,674,Andrew Gray,Xmlizer,1,1
+92,604,Andrew Gray,Tagishsimon,16,16
+92,348,Andrew Gray,Jupitus Smart,1,1
+92,417,Andrew Gray,Mduvekot,1,1
+92,368,Andrew Gray,LZia (WMF),1,1
+92,500,Andrew Gray,Pigsonthewing,7,7
+92,508,Andrew Gray,QZanden,2,2
+92,677,Andrew Gray,YoavR,2,2
+92,565,Andrew Gray,Shinnin,1,1
+92,435,Andrew Gray,MisterSynergy,3,3
+92,478,Andrew Gray,Oravrattas,2,2
+92,370,Andrew Gray,Larske,4,4
+92,183,Andrew Gray,Daniel Mietchen,2,2
+92,322,Andrew Gray,Jamez42,1,1
+92,624,Andrew Gray,Tkarcher,1,1
+92,335,Andrew Gray,Jheald,6,6
+92,627,Andrew Gray,TomT0m,2,2
+92,147,Andrew Gray,Bouzinac,5,5
+92,411,Andrew Gray,Matěj Suchánek,1,1
+92,166,Andrew Gray,ChristianKl,1,1
+92,302,Andrew Gray,Hundsrose,1,1
+92,385,Andrew Gray,Luitzen,1,1
+92,578,Andrew Gray,SlimVirgin,1,1
+92,531,Andrew Gray,RexxS,1,1
+92,491,Andrew Gray,Perohanych,1,1
+92,482,Andrew Gray,PKM,1,1
+92,294,Andrew Gray,Hjart,1,1
+92,331,Andrew Gray,Jean-Frédéric,1,1
+92,573,Andrew Gray,Simon Villeneuve,1,1
+92,201,Andrew Gray,Dipsacus fullonum,8,8
+92,673,Andrew Gray,Xaris333,1,1
+92,461,Andrew Gray,Nikki,1,1
+92,384,Andrew Gray,Luckyz,1,1
+92,107,Andrew Gray,AntonTarasenko,1,1
+92,503,Andrew Gray,Pmt,1,1
+92,576,Andrew Gray,Skakkle,1,1
+92,292,Andrew Gray,Hispano76,1,1
+92,538,Andrew Gray,Robertsilen,1,1
+92,459,Andrew Gray,Nicereddy,1,1
+93,247,Andrew J.Kurbiko,Fnielsen,1,1
+94,201,Anntinomy,Dipsacus fullonum,1,1
+95,405,Anonymous_username_359,Marsupium,1,1
+95,445,Anonymous_username_359,Multichill,1,1
+96,673,Anonymous_username_360,Xaris333,1,1
+96,435,Anonymous_username_360,MisterSynergy,1,1
+97,405,Anonymous_username_361,Marsupium,1,1
+98,169,Anonymous_username_362,Circeus,1,1
+98,604,Anonymous_username_362,Tagishsimon,1,1
+99,201,Anonymous_username_363,Dipsacus fullonum,1,1
+99,147,Anonymous_username_363,Bouzinac,1,1
+100,694,Anonymous_username_364,סיני.ר,1,1
+100,201,Anonymous_username_364,Dipsacus fullonum,1,1
+101,135,Anonymous_username_365,Belwine,1,1
+102,686,Anonymous_username_995,"} 
+
+} 
+
+
+Thank you if someone can help me:)
+ SO",1,1
+102,201,Anonymous_username_995,Dipsacus fullonum,1,1
+103,227,Anonymous_username_996,Epìdosis,1,1
+103,201,Anonymous_username_996,Dipsacus fullonum,1,1
+104,596,AnselmiJuan,Strakhov,1,1
+105,370,Anthere,Larske,1,1
+105,349,Anthere,Jura1,1,1
+105,604,Anthere,Tagishsimon,1,1
+106,201,AntisocialRyan,Dipsacus fullonum,2,2
+106,604,AntisocialRyan,Tagishsimon,2,2
+107,349,AntonTarasenko,Jura1,1,1
+107,201,AntonTarasenko,Dipsacus fullonum,1,1
+108,604,Antoni1626,Tagishsimon,1,1
+108,370,Antoni1626,Larske,1,1
+109,201,Antón Francho,Dipsacus fullonum,1,1
+110,411,Anvilaquarius,Matěj Suchánek,1,1
+110,124,Anvilaquarius,Ayack,1,1
+110,349,Anvilaquarius,Jura1,1,1
+110,361,Anvilaquarius,Korg,1,1
+110,435,Anvilaquarius,MisterSynergy,1,1
+110,335,Anvilaquarius,Jheald,2,2
+110,380,Anvilaquarius,Loominade,1,1
+110,575,Anvilaquarius,Sjoerddebruin,1,1
+111,627,Aram,TomT0m,1,1
+112,411,Arch2all,Matěj Suchánek,1,1
+113,604,Arjunaraoc,Tagishsimon,1,1
+114,201,Ark25,Dipsacus fullonum,1,1
+115,201,Arlo Barnes,Dipsacus fullonum,1,1
+116,201,Arnaugir,Dipsacus fullonum,1,1
+117,604,Arpyia,Tagishsimon,1,1
+117,201,Arpyia,Dipsacus fullonum,1,1
+118,604,Artix Kreiger,Tagishsimon,2,2
+118,370,Artix Kreiger,Larske,2,2
+118,335,Artix Kreiger,Jheald,1,1
+118,395,Artix Kreiger,Mahir256,1,1
+119,214,Aschroet,Edgars2007,1,1
+119,675,Aschroet,Yair rand,1,1
+119,201,Aschroet,Dipsacus fullonum,1,1
+119,349,Aschroet,Jura1,1,1
+120,147,Astur,Bouzinac,1,1
+120,604,Astur,Tagishsimon,1,1
+121,435,Atlasowa,MisterSynergy,1,1
+121,645,Atlasowa,VIGNERON,1,1
+122,604,Atopus,Tagishsimon,1,1
+122,411,Atopus,Matěj Suchánek,1,1
+123,201,Aximem,Dipsacus fullonum,1,1
+123,349,Aximem,Jura1,1,1
+124,349,Ayack,Jura1,6,6
+124,411,Ayack,Matěj Suchánek,2,2
+124,370,Ayack,Larske,2,2
+124,604,Ayack,Tagishsimon,2,2
+124,385,Ayack,Luitzen,1,1
+124,201,Ayack,Dipsacus fullonum,2,2
+124,335,Ayack,Jheald,1,1
+125,435,Azgar,MisterSynergy,1,1
+126,370,BCU MSS BDC,Larske,1,1
+127,378,BOT-Twm Crys,Llywelyn2000,1,1
+127,201,BOT-Twm Crys,Dipsacus fullonum,1,1
+127,349,BOT-Twm Crys,Jura1,1,1
+128,604,Back ache,Tagishsimon,1,1
+129,370,Balû,Larske,1,1
+130,604,Bblanckemane,Tagishsimon,1,1
+131,201,Bcoh,Dipsacus fullonum,2,2
+132,604,Beireke1,Tagishsimon,1,1
+133,604,Beleg Tâl,Tagishsimon,1,1
+134,647,Bella Situazione,ValterVB,1,1
+134,435,Bella Situazione,MisterSynergy,1,1
+134,592,Bella Situazione,Steak,1,1
+134,411,Bella Situazione,Matěj Suchánek,1,1
+136,370,Bencemac,Larske,1,1
+136,448,Bencemac,Máté,1,1
+136,201,Bencemac,Dipsacus fullonum,1,1
+137,627,Bennylin,TomT0m,1,1
+137,411,Bennylin,Matěj Suchánek,1,1
+138,435,Benoit Rochon,MisterSynergy,1,1
+138,214,Benoit Rochon,Edgars2007,1,1
+138,411,Benoit Rochon,Matěj Suchánek,2,2
+138,336,Benoit Rochon,Jklamo,1,1
+138,604,Benoit Rochon,Tagishsimon,4,4
+138,627,Benoit Rochon,TomT0m,1,1
+138,385,Benoit Rochon,Luitzen,2,2
+138,142,Benoit Rochon,Bilbo40,1,1
+138,249,Benoit Rochon,Fralambert,1,1
+139,411,Betterknower,Matěj Suchánek,1,1
+140,592,Bigbossfarin,Steak,1,1
+140,411,Bigbossfarin,Matěj Suchánek,1,1
+140,672,Bigbossfarin,XXN,1,1
+140,179,Bigbossfarin,D1gggg,1,1
+140,645,Bigbossfarin,VIGNERON,1,1
+140,435,Bigbossfarin,MisterSynergy,1,1
+140,639,Bigbossfarin,TweetsFactsAndQueries,1,1
+140,385,Bigbossfarin,Luitzen,1,1
+141,201,Bilalox01,Dipsacus fullonum,1,1
+141,604,Bilalox01,Tagishsimon,1,1
+141,311,Bilalox01,Infovarius,1,1
+142,604,Bilbo40,Tagishsimon,1,1
+142,249,Bilbo40,Fralambert,1,1
+143,604,Bitofdust,Tagishsimon,1,1
+144,657,Bjohas,Vort,1,1
+144,508,Bjohas,QZanden,1,1
+145,604,Bluerasberry,Tagishsimon,1,1
+145,201,Bluerasberry,Dipsacus fullonum,1,1
+146,349,Bodhisattwa,Jura1,2,2
+146,604,Bodhisattwa,Tagishsimon,1,1
+147,179,Bouzinac,D1gggg,1,1
+147,488,Bouzinac,Pasleim,1,1
+147,645,Bouzinac,VIGNERON,2,2
+147,500,Bouzinac,Pigsonthewing,1,1
+147,335,Bouzinac,Jheald,2,2
+147,411,Bouzinac,Matěj Suchánek,6,6
+147,604,Bouzinac,Tagishsimon,55,55
+147,600,Bouzinac,Susannaanas,1,1
+147,639,Bouzinac,TweetsFactsAndQueries,1,1
+147,435,Bouzinac,MisterSynergy,2,2
+147,630,Bouzinac,Touam,1,1
+147,627,Bouzinac,TomT0m,10,10
+147,370,Bouzinac,Larske,9,9
+147,594,Bouzinac,Steffenschneider123,1,1
+147,288,Bouzinac,HenkvD,1,1
+147,349,Bouzinac,Jura1,25,25
+147,595,Bouzinac,Strainu,1,1
+147,336,Bouzinac,Jklamo,1,1
+147,385,Bouzinac,Luitzen,1,1
+147,226,Bouzinac,Enzino,1,1
+147,541,Bouzinac,Roland45,1,1
+147,158,Bouzinac,CanadianCodhead,1,1
+147,437,Bouzinac,Moebeus,1,1
+147,311,Bouzinac,Infovarius,3,3
+147,294,Bouzinac,Hjart,2,2
+147,403,Bouzinac,MarioGom,1,1
+147,592,Bouzinac,Steak,2,2
+147,693,Bouzinac,ויקיג&#39;אנקי,1,1
+147,583,Bouzinac,So9q,2,2
+147,201,Bouzinac,Dipsacus fullonum,42,42
+147,458,Bouzinac,Newt713,1,1
+147,439,Bouzinac,Mohammad Hijjawi,1,1
+147,478,Bouzinac,Oravrattas,1,1
+147,227,Bouzinac,Epìdosis,1,1
+147,339,Bouzinac,John Cummings,1,1
+147,466,Bouzinac,Nonoumasy,1,1
+147,656,Bouzinac,Vojtěch Dostál,1,1
+147,262,Bouzinac,Gettinwikiwidit,1,1
+147,384,Bouzinac,Luckyz,1,1
+147,490,Bouzinac,Pere prlpz,1,1
+148,673,Bovlb,Xaris333,1,1
+148,201,Bovlb,Dipsacus fullonum,2,2
+148,349,Bovlb,Jura1,1,1
+148,604,Bovlb,Tagishsimon,1,1
+148,639,Bovlb,TweetsFactsAndQueries,1,1
+149,370,Boxed,Larske,1,1
+150,201,Broichmore,Dipsacus fullonum,1,1
+151,604,Broken chords,Tagishsimon,1,1
+152,201,BrownHairedGirl,Dipsacus fullonum,1,1
+153,370,Burrobert,Larske,1,1
+154,604,Calliopejen1,Tagishsimon,1,1
+155,435,CalvinBall,MisterSynergy,1,1
+155,339,CalvinBall,John Cummings,1,1
+155,668,CalvinBall,Wittylama,1,1
+155,604,CalvinBall,Tagishsimon,3,3
+155,411,CalvinBall,Matěj Suchánek,1,1
+155,349,CalvinBall,Jura1,1,1
+155,627,CalvinBall,TomT0m,1,1
+155,616,CalvinBall,Theklan,1,1
+156,195,CamelCaseNick,Denny,1,1
+156,598,CamelCaseNick,Succu,1,1
+157,602,Camillu87,Syced,1,1
+157,336,Camillu87,Jklamo,1,1
+158,349,CanadianCodhead,Jura1,1,1
+159,604,Carlinmack,Tagishsimon,1,1
+160,201,Carlobia,Dipsacus fullonum,1,1
+161,370,Cavernia,Larske,1,1
+161,201,Cavernia,Dipsacus fullonum,1,1
+162,349,Celestinesucess,Jura1,1,1
+162,201,Celestinesucess,Dipsacus fullonum,1,1
+162,604,Celestinesucess,Tagishsimon,1,1
+163,604,CennoxX,Tagishsimon,1,1
+164,201,Chidgk1,Dipsacus fullonum,2,2
+164,503,Chidgk1,Pmt,1,1
+164,604,Chidgk1,Tagishsimon,1,1
+165,604,Christian Ferrer,Tagishsimon,6,6
+165,349,Christian Ferrer,Jura1,2,2
+165,232,Christian Ferrer,Estopedist1,1,1
+165,435,Christian Ferrer,MisterSynergy,1,1
+165,201,Christian Ferrer,Dipsacus fullonum,4,4
+165,627,Christian Ferrer,TomT0m,1,1
+166,349,ChristianKl,Jura1,3,3
+166,411,ChristianKl,Matěj Suchánek,4,4
+166,435,ChristianKl,MisterSynergy,3,3
+166,592,ChristianKl,Steak,1,1
+166,604,ChristianKl,Tagishsimon,1,1
+166,201,ChristianKl,Dipsacus fullonum,6,6
+166,285,ChristianKl,Hannes Röst,1,1
+166,645,ChristianKl,VIGNERON,1,1
+166,478,ChristianKl,Oravrattas,1,1
+166,227,ChristianKl,Epìdosis,1,1
+166,569,ChristianKl,Sic19,1,1
+167,596,ChristianSW,Strakhov,1,1
+167,604,ChristianSW,Tagishsimon,1,1
+168,604,Christoph Braun,Tagishsimon,2,2
+169,604,Circeus,Tagishsimon,1,1
+170,604,Clements.UWLib,Tagishsimon,2,2
+171,201,Clifflandis,Dipsacus fullonum,5,5
+171,395,Clifflandis,Mahir256,1,1
+171,349,Clifflandis,Jura1,1,1
+172,349,Clifford Anderson,Jura1,1,1
+173,385,Conny,Luitzen,1,1
+173,604,Conny,Tagishsimon,3,3
+174,461,Crazy1880,Nikki,1,1
+174,411,Crazy1880,Matěj Suchánek,1,1
+175,411,Crochet.david,Matěj Suchánek,1,1
+176,349,Cuidro,Jura1,1,1
+177,604,Czar,Tagishsimon,3,3
+178,349,D Wells,Jura1,1,1
+178,311,D Wells,Infovarius,1,1
+178,248,D Wells,Fractaler,1,1
+179,349,D1gggg,Jura1,4,4
+179,311,D1gggg,Infovarius,2,2
+179,411,D1gggg,Matěj Suchánek,5,5
+179,478,D1gggg,Oravrattas,3,3
+179,647,D1gggg,ValterVB,1,1
+179,508,D1gggg,QZanden,2,2
+179,435,D1gggg,MisterSynergy,1,1
+179,657,D1gggg,Vort,1,1
+179,564,D1gggg,SharkD,2,2
+179,211,D1gggg,EU explained,1,1
+179,255,D1gggg,Fuzheado,1,1
+179,214,D1gggg,Edgars2007,1,1
+179,673,D1gggg,Xaris333,2,2
+179,183,D1gggg,Daniel Mietchen,1,1
+179,658,D1gggg,Walkerma,1,1
+179,254,D1gggg,Fusanari Shimizu,1,1
+179,655,D1gggg,Vladimir Alexiev,1,1
+179,645,D1gggg,VIGNERON,1,1
+179,335,D1gggg,Jheald,1,1
+180,201,Daanvr,Dipsacus fullonum,1,1
+180,604,Daanvr,Tagishsimon,1,1
+181,201,Daehan,Dipsacus fullonum,1,1
+182,349,Dagrenzer,Jura1,1,1
+183,488,Daniel Mietchen,Pasleim,1,1
+183,349,Daniel Mietchen,Jura1,9,9
+183,658,Daniel Mietchen,Walkerma,2,2
+183,411,Daniel Mietchen,Matěj Suchánek,5,5
+183,645,Daniel Mietchen,VIGNERON,1,1
+183,372,Daniel Mietchen,Lea Lacroix (WMDE),2,2
+183,429,Daniel Mietchen,Micru,1,1
+183,336,Daniel Mietchen,Jklamo,1,1
+183,639,Daniel Mietchen,TweetsFactsAndQueries,3,3
+183,557,Daniel Mietchen,Sannita,1,1
+183,435,Daniel Mietchen,MisterSynergy,2,2
+183,370,Daniel Mietchen,Larske,4,4
+183,604,Daniel Mietchen,Tagishsimon,6,6
+183,335,Daniel Mietchen,Jheald,1,1
+183,494,Daniel Mietchen,Peter coxhead,1,1
+183,598,Daniel Mietchen,Succu,1,1
+183,500,Daniel Mietchen,Pigsonthewing,1,1
+183,503,Daniel Mietchen,Pmt,1,1
+183,385,Daniel Mietchen,Luitzen,1,1
+183,201,Daniel Mietchen,Dipsacus fullonum,4,4
+183,395,Daniel Mietchen,Mahir256,1,1
+183,393,Daniel Mietchen,Mad melone,1,1
+184,488,Danyaljj,Pasleim,1,1
+185,201,Darcy Quesnel,Dipsacus fullonum,1,1
+186,435,DarwIn,MisterSynergy,1,1
+187,201,Data Gamer,Dipsacus fullonum,6,6
+187,311,Data Gamer,Infovarius,1,1
+187,349,Data Gamer,Jura1,3,3
+187,478,Data Gamer,Oravrattas,1,1
+187,411,Data Gamer,Matěj Suchánek,1,1
+187,645,Data Gamer,VIGNERON,1,1
+187,604,Data Gamer,Tagishsimon,2,2
+188,604,Datawiki30,Tagishsimon,2,2
+188,435,Datawiki30,MisterSynergy,1,1
+188,385,Datawiki30,Luitzen,1,1
+189,604,Davidpar,Tagishsimon,2,2
+189,349,Davidpar,Jura1,1,1
+189,201,Davidpar,Dipsacus fullonum,1,1
+190,435,Dcheney,MisterSynergy,1,1
+191,370,Dealerofsalvation,Larske,1,1
+191,604,Dealerofsalvation,Tagishsimon,1,1
+192,604,Debenben,Tagishsimon,1,1
+192,435,Debenben,MisterSynergy,1,1
+193,370,Deborahjay,Larske,1,1
+193,604,Deborahjay,Tagishsimon,2,2
+193,201,Deborahjay,Dipsacus fullonum,2,2
+194,201,DellaCG,Dipsacus fullonum,1,1
+194,604,DellaCG,Tagishsimon,2,2
+195,598,Denny,Succu,1,1
+196,604,Destokado,Tagishsimon,1,1
+197,604,DevXen,Tagishsimon,1,1
+198,201,Dichter,Dipsacus fullonum,1,1
+199,201,Diego (WMF),Dipsacus fullonum,1,1
+199,604,Diego (WMF),Tagishsimon,1,1
+200,201,Diegodlh,Dipsacus fullonum,1,1
+201,432,Dipsacus fullonum,Mill 1,2,2
+201,500,Dipsacus fullonum,Pigsonthewing,5,5
+201,604,Dipsacus fullonum,Tagishsimon,84,84
+201,370,Dipsacus fullonum,Larske,7,7
+201,503,Dipsacus fullonum,Pmt,11,11
+201,505,Dipsacus fullonum,Popperipopp,2,2
+201,673,Dipsacus fullonum,Xaris333,5,5
+201,538,Dipsacus fullonum,Robertsilen,4,4
+201,349,Dipsacus fullonum,Jura1,104,104
+201,335,Dipsacus fullonum,Jheald,2,2
+201,664,Dipsacus fullonum,WikiJunkie,1,1
+201,331,Dipsacus fullonum,Jean-Frédéric,1,1
+201,681,Dipsacus fullonum,Zanimum,1,1
+201,634,Dipsacus fullonum,Trade,7,7
+201,550,Dipsacus fullonum,S2rapoport,1,1
+201,402,Dipsacus fullonum,MargaretRDonald,5,5
+201,598,Dipsacus fullonum,Succu,1,1
+201,336,Dipsacus fullonum,Jklamo,2,2
+201,275,Dipsacus fullonum,Grouah,1,1
+201,411,Dipsacus fullonum,Matěj Suchánek,1,1
+201,227,Dipsacus fullonum,Epìdosis,10,10
+201,384,Dipsacus fullonum,Luckyz,4,4
+201,680,Dipsacus fullonum,Zache,1,1
+201,473,Dipsacus fullonum,Ogmios,1,1
+201,430,Dipsacus fullonum,Mike Peel,3,3
+201,395,Dipsacus fullonum,Mahir256,6,6
+201,645,Dipsacus fullonum,VIGNERON,3,3
+201,695,Dipsacus fullonum,علاء الدين,1,1
+201,686,Dipsacus fullonum,"} 
+
+} 
+
+
+Thank you if someone can help me:)
+ SO",1,1
+201,388,Dipsacus fullonum,M2545,2,2
+201,675,Dipsacus fullonum,Yair rand,2,2
+201,474,Dipsacus fullonum,Olaniyan Olushola,1,1
+201,639,Dipsacus fullonum,TweetsFactsAndQueries,2,2
+201,566,Dipsacus fullonum,Shisma,3,3
+201,458,Dipsacus fullonum,Newt713,2,2
+201,548,Dipsacus fullonum,S.A. Julio,2,2
+201,358,Dipsacus fullonum,Kimdime,1,1
+201,628,Dipsacus fullonum,Tomastvivlaren,1,1
+201,204,Dipsacus fullonum,Doc Taxon,2,2
+201,690,Dipsacus fullonum,Сидик из ПТУ,1,1
+201,311,Dipsacus fullonum,Infovarius,11,11
+201,461,Dipsacus fullonum,Nikki,4,4
+201,489,Dipsacus fullonum,Paucabot,1,1
+201,236,Dipsacus fullonum,Evolution and evolvability,3,3
+201,553,Dipsacus fullonum,Sadads,1,1
+201,342,Dipsacus fullonum,Jona,1,1
+201,364,Dipsacus fullonum,Krassotkin,1,1
+201,616,Dipsacus fullonum,Theklan,5,5
+201,627,Dipsacus fullonum,TomT0m,8,8
+201,378,Dipsacus fullonum,Llywelyn2000,1,1
+201,292,Dipsacus fullonum,Hispano76,3,3
+201,374,Dipsacus fullonum,Levana Taylor,4,4
+201,612,Dipsacus fullonum,Thatoneweirdwikier,1,1
+201,647,Dipsacus fullonum,ValterVB,2,2
+201,650,Dipsacus fullonum,Vincent Tep,1,1
+201,220,Dipsacus fullonum,Elya,4,4
+201,477,Dipsacus fullonum,Ontweso,1,1
+201,596,Dipsacus fullonum,Strakhov,1,1
+201,586,Dipsacus fullonum,Sovxx,1,1
+201,592,Dipsacus fullonum,Steak,9,9
+201,393,Dipsacus fullonum,Mad melone,1,1
+201,380,Dipsacus fullonum,Loominade,2,2
+201,666,Dipsacus fullonum,Wikinaut,1,1
+201,434,Dipsacus fullonum,Miraclepine,3,3
+201,286,Dipsacus fullonum,Hannolans,1,1
+201,209,Dipsacus fullonum,Dragons flight,1,1
+201,483,Dipsacus fullonum,PPEscientist,1,1
+201,502,Dipsacus fullonum,Piotrus,2,2
+201,475,Dipsacus fullonum,Olea,2,2
+201,289,Dipsacus fullonum,Herzi Pinki,2,2
+201,439,Dipsacus fullonum,Mohammad Hijjawi,1,1
+201,435,Dipsacus fullonum,MisterSynergy,7,7
+201,534,Dipsacus fullonum,Ricky81682,1,1
+201,304,Dipsacus fullonum,Hwem,1,1
+201,324,Dipsacus fullonum,Jan.zhouf,2,2
+201,543,Dipsacus fullonum,Rotideypoc41352,1,1
+201,574,Dipsacus fullonum,SixTwoEight,1,1
+201,509,Dipsacus fullonum,QueryBeginner,1,1
+201,441,Dipsacus fullonum,Montanit,1,1
+201,285,Dipsacus fullonum,Hannes Röst,3,3
+201,478,Dipsacus fullonum,Oravrattas,3,3
+201,561,Dipsacus fullonum,Sdkb,1,1
+201,635,Dipsacus fullonum,Trilotat,11,11
+201,491,Dipsacus fullonum,Perohanych,1,1
+201,470,Dipsacus fullonum,Nstrc,3,3
+201,371,Dipsacus fullonum,Le-sens-commun,1,1
+201,519,Dipsacus fullonum,Raymond,1,1
+201,339,Dipsacus fullonum,John Cummings,2,2
+201,587,Dipsacus fullonum,Sphilbrick,1,1
+201,646,Dipsacus fullonum,Vahurzpu,2,2
+201,217,Dipsacus fullonum,Einar Myre,1,1
+201,208,Dipsacus fullonum,DrThneed,2,2
+201,327,Dipsacus fullonum,Jarekt,3,3
+201,576,Dipsacus fullonum,Skakkle,1,1
+201,459,Dipsacus fullonum,Nicereddy,3,3
+201,423,Dipsacus fullonum,Memoriav-bdc,2,2
+201,425,Dipsacus fullonum,Mfchris84,1,1
+201,694,Dipsacus fullonum,סיני.ר,1,1
+201,381,Dipsacus fullonum,Lothur,1,1
+201,508,Dipsacus fullonum,QZanden,1,1
+201,466,Dipsacus fullonum,Nonoumasy,5,5
+201,446,Dipsacus fullonum,Myst,1,1
+201,270,Dipsacus fullonum,Goldmund100,1,1
+201,521,Dipsacus fullonum,Realworldobject,1,1
+201,258,Dipsacus fullonum,Gamaliel,1,1
+201,669,Dipsacus fullonum,Wolbo,3,3
+201,498,Dipsacus fullonum,Piecesofuk,2,2
+201,400,Dipsacus fullonum,Marbot,1,1
+201,656,Dipsacus fullonum,Vojtěch Dostál,2,2
+201,573,Dipsacus fullonum,Simon Villeneuve,3,3
+201,330,Dipsacus fullonum,Jcornelius,1,1
+201,511,Dipsacus fullonum,Quimper200,1,1
+201,449,Dipsacus fullonum,NMaia,2,2
+201,515,Dipsacus fullonum,Rachmat04,1,1
+201,230,Dipsacus fullonum,Esia1688,2,2
+201,262,Dipsacus fullonum,Gettinwikiwidit,3,3
+201,526,Dipsacus fullonum,Remi Mathis,1,1
+201,591,Dipsacus fullonum,Staph aureus,1,1
+201,495,Dipsacus fullonum,Petermr,1,1
+201,492,Dipsacus fullonum,Peteforsyth,2,2
+201,677,Dipsacus fullonum,YoavR,1,1
+201,593,Dipsacus fullonum,Stefan Kühn,1,1
+201,659,Dipsacus fullonum,Wallacegromit1,1,1
+201,497,Dipsacus fullonum,Phoebe,1,1
+201,692,Dipsacus fullonum,ԱշոտՏՆՂ,1,1
+201,472,Dipsacus fullonum,Oa01,1,1
+201,260,Dipsacus fullonum,Geogast,3,3
+201,238,Dipsacus fullonum,FabC,2,2
+201,688,Dipsacus fullonum,Π π π,1,1
+201,569,Dipsacus fullonum,Sic19,1,1
+201,559,Dipsacus fullonum,Scarabocchio,1,1
+201,334,Dipsacus fullonum,Jhawkinson,1,1
+201,367,Dipsacus fullonum,LD,1,1
+201,268,Dipsacus fullonum,Glennznl,1,1
+201,617,Dipsacus fullonum,Theredproject,1,1
+201,638,Dipsacus fullonum,Tuga1143,1,1
+201,482,Dipsacus fullonum,PKM,2,2
+201,571,Dipsacus fullonum,Silva Selva,1,1
+201,606,Dipsacus fullonum,Tcp-ip,1,1
+201,516,Dipsacus fullonum,Ralfalfa83,1,1
+201,601,Dipsacus fullonum,Swicher,1,1
+201,520,Dipsacus fullonum,Rboatright,1,1
+201,562,Dipsacus fullonum,Sebastian Wallroth,1,1
+201,490,Dipsacus fullonum,Pere prlpz,2,2
+201,485,Dipsacus fullonum,Pablísima,1,1
+201,414,Dipsacus fullonum,McSearch,1,1
+201,610,Dipsacus fullonum,Tetizeraz,1,1
+201,306,Dipsacus fullonum,Ianlopez1115,1,1
+201,642,Dipsacus fullonum,Underbar dk,1,1
+201,570,Dipsacus fullonum,Silanoc,1,1
+201,605,Dipsacus fullonum,Takhirgeran Umar,1,1
+201,651,Dipsacus fullonum,Vis M,1,1
+201,356,Dipsacus fullonum,KayaNatsumi,1,1
+201,447,Dipsacus fullonum,Mzajac,1,1
+201,555,Dipsacus fullonum,Salgo60,1,1
+201,300,Dipsacus fullonum,HughLilly,2,2
+201,376,Dipsacus fullonum,Lirazelf,1,1
+201,310,Dipsacus fullonum,Inductiveload,2,2
+201,546,Dipsacus fullonum,Rrrrraaaa,1,1
+201,602,Dipsacus fullonum,Syced,1,1
+201,295,Dipsacus fullonum,Hl,1,1
+201,340,Dipsacus fullonum,Jollywatt,1,1
+201,234,Dipsacus fullonum,EvaSeidlmayer,1,1
+201,597,Dipsacus fullonum,Streetmathematician,1,1
+202,604,Dirac,Tagishsimon,2,2
+202,385,Dirac,Luitzen,1,1
+202,425,Dirac,Mfchris84,1,1
+202,349,Dirac,Jura1,1,1
+203,604,Divudi85,Tagishsimon,2,2
+204,435,Doc Taxon,MisterSynergy,7,7
+204,580,Doc Taxon,Smalyshev (WMF),1,1
+204,370,Doc Taxon,Larske,5,5
+204,214,Doc Taxon,Edgars2007,1,1
+204,349,Doc Taxon,Jura1,2,2
+204,604,Doc Taxon,Tagishsimon,6,6
+204,624,Doc Taxon,Tkarcher,1,1
+204,425,Doc Taxon,Mfchris84,1,1
+204,493,Doc Taxon,Peter James,1,1
+205,604,Docuracy,Tagishsimon,1,1
+206,395,Dominic,Mahir256,1,1
+206,435,Dominic,MisterSynergy,1,1
+206,349,Dominic,Jura1,1,1
+207,349,Doraemonplus,Jura1,1,1
+207,370,Doraemonplus,Larske,1,1
+208,604,DrThneed,Tagishsimon,4,4
+210,604,Dread83,Tagishsimon,1,1
+211,478,EU explained,Oravrattas,1,1
+211,411,EU explained,Matěj Suchánek,1,1
+212,604,Ecritures,Tagishsimon,2,2
+212,565,Ecritures,Shinnin,1,1
+212,216,Ecritures,Edoderoo,1,1
+213,604,Edgar181,Tagishsimon,1,1
+214,411,Edgars2007,Matěj Suchánek,19,19
+214,336,Edgars2007,Jklamo,4,4
+214,625,Edgars2007,Tobias1984,2,2
+214,349,Edgars2007,Jura1,10,10
+214,500,Edgars2007,Pigsonthewing,6,6
+214,227,Edgars2007,Epìdosis,3,3
+214,488,Edgars2007,Pasleim,11,11
+214,588,Edgars2007,Spinster,1,1
+214,353,Edgars2007,Kaldari,1,1
+214,663,Edgars2007,Wesalius,2,2
+214,592,Edgars2007,Steak,3,3
+214,311,Edgars2007,Infovarius,4,4
+214,435,Edgars2007,MisterSynergy,11,11
+214,440,Edgars2007,Molarus,1,1
+214,297,Edgars2007,Hoo man,1,1
+214,525,Edgars2007,Reem Al-Kashif,1,1
+214,647,Edgars2007,ValterVB,3,3
+214,604,Edgars2007,Tagishsimon,7,7
+214,556,Edgars2007,Sander.v.Ginkel,1,1
+214,431,Edgars2007,Mikey641,5,5
+214,325,Edgars2007,Jane023,1,1
+214,637,Edgars2007,Tubezlob,2,2
+214,261,Edgars2007,GerardM,1,1
+214,318,Edgars2007,Izno,1,1
+214,433,Edgars2007,Mippzon,1,1
+214,461,Edgars2007,Nikki,1,1
+214,577,Edgars2007,Sky xe,1,1
+214,314,Edgars2007,Innocent bystander,2,2
+214,489,Edgars2007,Paucabot,1,1
+214,655,Edgars2007,Vladimir Alexiev,2,2
+214,669,Edgars2007,Wolbo,2,2
+214,616,Edgars2007,Theklan,1,1
+214,508,Edgars2007,QZanden,3,3
+214,277,Edgars2007,Gutsul,1,1
+214,639,Edgars2007,TweetsFactsAndQueries,1,1
+214,598,Edgars2007,Succu,1,1
+214,279,Edgars2007,HYanWong,1,1
+214,564,Edgars2007,SharkD,1,1
+214,501,Edgars2007,Pintoch,2,2
+214,656,Edgars2007,Vojtěch Dostál,1,1
+214,633,Edgars2007,TrWd2,1,1
+214,370,Edgars2007,Larske,3,3
+214,482,Edgars2007,PKM,1,1
+214,394,Edgars2007,Mahdimoqri,1,1
+214,335,Edgars2007,Jheald,1,1
+215,604,EdoAug,Tagishsimon,1,1
+215,510,EdoAug,Quesotiotyo,1,1
+215,312,EdoAug,Infrastruktur,1,1
+216,411,Edoderoo,Matěj Suchánek,1,1
+216,565,Edoderoo,Shinnin,1,1
+216,604,Edoderoo,Tagishsimon,1,1
+216,349,Edoderoo,Jura1,1,1
+216,219,Edoderoo,Ellywa,1,1
+217,503,Einar Myre,Pmt,1,1
+217,478,Einar Myre,Oravrattas,1,1
+218,604,Elisardojm,Tagishsimon,1,1
+219,349,Ellywa,Jura1,1,1
+220,435,Elya,MisterSynergy,2,2
+220,385,Elya,Luitzen,1,1
+220,604,Elya,Tagishsimon,3,3
+220,627,Elya,TomT0m,1,1
+220,349,Elya,Jura1,3,3
+220,370,Elya,Larske,1,1
+220,477,Elya,Ontweso,1,1
+223,604,EncycloABC,Tagishsimon,1,1
+223,284,EncycloABC,HandsomeBoy,1,1
+223,656,EncycloABC,Vojtěch Dostál,1,1
+224,435,EnemyOfTheState,MisterSynergy,1,1
+225,436,Envlh,Mitsubayashi13,1,1
+225,430,Envlh,Mike Peel,1,1
+225,411,Envlh,Matěj Suchánek,1,1
+225,349,Envlh,Jura1,1,1
+225,387,Envlh,Lydia Pintscher (WMDE),1,1
+225,579,Envlh,Slowking4,1,1
+225,604,Envlh,Tagishsimon,1,1
+225,537,Envlh,Robby,1,1
+227,411,Epìdosis,Matěj Suchánek,6,6
+227,349,Epìdosis,Jura1,15,15
+227,311,Epìdosis,Infovarius,1,1
+227,336,Epìdosis,Jklamo,1,1
+227,604,Epìdosis,Tagishsimon,14,14
+227,435,Epìdosis,MisterSynergy,4,4
+227,370,Epìdosis,Larske,5,5
+227,592,Epìdosis,Steak,1,1
+227,627,Epìdosis,TomT0m,1,1
+227,304,Epìdosis,Hwem,1,1
+227,546,Epìdosis,Rrrrraaaa,1,1
+228,508,Erfurth,QZanden,1,1
+228,349,Erfurth,Jura1,1,1
+229,639,Esh77,TweetsFactsAndQueries,1,1
+230,262,Esia1688,Gettinwikiwidit,1,1
+230,311,Esia1688,Infovarius,1,1
+230,349,Esia1688,Jura1,1,1
+231,604,Esquilo,Tagishsimon,1,1
+231,370,Esquilo,Larske,1,1
+232,349,Estopedist1,Jura1,1,1
+233,349,EvK,Jura1,1,1
+234,310,EvaSeidlmayer,Inductiveload,1,1
+234,435,EvaSeidlmayer,MisterSynergy,1,1
+234,604,EvaSeidlmayer,Tagishsimon,1,1
+235,643,Evad37,Underlying lk,1,1
+235,604,Evad37,Tagishsimon,1,1
+235,614,Evad37,TheDJ,1,1
+236,385,Evolution and evolvability,Luitzen,1,1
+236,370,Evolution and evolvability,Larske,2,2
+236,395,Evolution and evolvability,Mahir256,1,1
+236,604,Evolution and evolvability,Tagishsimon,2,2
+237,604,Exoped,Tagishsimon,1,1
+237,411,Exoped,Matěj Suchánek,1,1
+238,565,FabC,Shinnin,1,1
+238,656,FabC,Vojtěch Dostál,1,1
+238,349,FabC,Jura1,1,1
+239,604,FactoProphyl,Tagishsimon,1,1
+239,349,FactoProphyl,Jura1,1,1
+240,604,Fayenatic london,Tagishsimon,1,1
+240,411,Fayenatic london,Matěj Suchánek,1,1
+240,370,Fayenatic london,Larske,1,1
+241,604,Fences and windows,Tagishsimon,1,1
+241,370,Fences and windows,Larske,1,1
+242,349,Ferviri,Jura1,1,1
+242,370,Ferviri,Larske,1,1
+243,349,Fidoez,Jura1,1,1
+244,645,Floatingpurr,VIGNERON,1,1
+245,604,Flor WMCH,Tagishsimon,1,1
+246,435,Florentyna,MisterSynergy,2,2
+246,500,Florentyna,Pigsonthewing,1,1
+246,395,Florentyna,Mahir256,1,1
+246,264,Florentyna,Ghuron,1,1
+247,523,Fnielsen,Recherchedienst,1,1
+247,604,Fnielsen,Tagishsimon,1,1
+248,349,Fractaler,Jura1,1,1
+248,311,Fractaler,Infovarius,1,1
+249,411,Fralambert,Matěj Suchánek,1,1
+249,435,Fralambert,MisterSynergy,1,1
+249,604,Fralambert,Tagishsimon,5,5
+250,604,Frayae,Tagishsimon,2,2
+250,335,Frayae,Jheald,1,1
+251,604,Frlgin,Tagishsimon,1,1
+252,349,Frog23,Jura1,1,1
+252,604,Frog23,Tagishsimon,1,1
+253,645,Fructibus,VIGNERON,1,1
+254,411,Fusanari Shimizu,Matěj Suchánek,1,1
+254,604,Fusanari Shimizu,Tagishsimon,1,1
+256,604,GPSLeo,Tagishsimon,1,1
+256,435,GPSLeo,MisterSynergy,1,1
+256,411,GPSLeo,Matěj Suchánek,1,1
+257,656,Galopax,Vojtěch Dostál,1,1
+257,475,Galopax,Olea,1,1
+258,604,Gamaliel,Tagishsimon,3,3
+258,349,Gamaliel,Jura1,2,2
+258,395,Gamaliel,Mahir256,1,1
+259,604,Gauri,Tagishsimon,1,1
+260,604,Geogast,Tagishsimon,4,4
+260,349,Geogast,Jura1,2,2
+261,488,GerardM,Pasleim,3,3
+261,411,GerardM,Matěj Suchánek,4,4
+261,318,GerardM,Izno,1,1
+261,647,GerardM,ValterVB,1,1
+261,500,GerardM,Pigsonthewing,1,1
+261,406,GerardM,MartinPoulter,1,1
+261,604,GerardM,Tagishsimon,3,3
+261,395,GerardM,Mahir256,1,1
+261,335,GerardM,Jheald,2,2
+261,349,GerardM,Jura1,1,1
+261,639,GerardM,TweetsFactsAndQueries,1,1
+261,673,GerardM,Xaris333,1,1
+261,370,GerardM,Larske,1,1
+262,435,Gettinwikiwidit,MisterSynergy,1,1
+262,604,Gettinwikiwidit,Tagishsimon,4,4
+262,349,Gettinwikiwidit,Jura1,1,1
+262,335,Gettinwikiwidit,Jheald,1,1
+263,645,Ghilt,VIGNERON,1,1
+263,335,Ghilt,Jheald,1,1
+263,411,Ghilt,Matěj Suchánek,1,1
+263,435,Ghilt,MisterSynergy,1,1
+264,395,Ghuron,Mahir256,1,1
+266,435,GiordanoArman,MisterSynergy,1,1
+266,604,GiordanoArman,Tagishsimon,2,2
+267,349,Gittenburg,Jura1,1,1
+268,604,Glennznl,Tagishsimon,1,1
+269,349,Gnrc,Jura1,1,1
+272,344,Gordibach,Jsamwrites,1,1
+273,604,Goultard59,Tagishsimon,1,1
+274,604,GreenC,Tagishsimon,2,2
+274,435,GreenC,MisterSynergy,1,1
+275,411,Grouah,Matěj Suchánek,1,1
+276,604,GualdimG,Tagishsimon,10,10
+278,349,H4stings,Jura1,1,1
+279,435,HYanWong,MisterSynergy,1,1
+279,647,HYanWong,ValterVB,1,1
+279,645,HYanWong,VIGNERON,1,1
+279,627,HYanWong,TomT0m,1,1
+280,604,Habst,Tagishsimon,1,1
+280,510,Habst,Quesotiotyo,1,1
+281,604,Hadassahlove,Tagishsimon,1,1
+282,604,Hadi,Tagishsimon,2,2
+283,488,Ham II,Pasleim,1,1
+283,604,Ham II,Tagishsimon,1,1
+284,604,HandsomeBoy,Tagishsimon,1,1
+284,656,HandsomeBoy,Vojtěch Dostál,1,1
+285,645,Hannes Röst,VIGNERON,1,1
+285,349,Hannes Röst,Jura1,2,2
+285,627,Hannes Röst,TomT0m,1,1
+286,349,Hannolans,Jura1,2,2
+287,604,Hebejebelus,Tagishsimon,1,1
+288,604,HenkvD,Tagishsimon,1,1
+288,349,HenkvD,Jura1,1,1
+289,488,Herzi Pinki,Pasleim,1,1
+289,435,Herzi Pinki,MisterSynergy,1,1
+289,370,Herzi Pinki,Larske,1,1
+289,349,Herzi Pinki,Jura1,1,1
+290,370,Hiperterminal,Larske,1,1
+291,604,Hippokrene,Tagishsimon,2,2
+291,349,Hippokrene,Jura1,2,2
+292,604,Hispano76,Tagishsimon,1,1
+292,349,Hispano76,Jura1,2,2
+293,320,Hiàn,JJBullet,1,1
+294,311,Hjart,Infovarius,1,1
+294,370,Hjart,Larske,1,1
+294,604,Hjart,Tagishsimon,1,1
+295,370,Hl,Larske,1,1
+295,604,Hl,Tagishsimon,2,2
+295,300,Hl,HughLilly,1,1
+296,604,Hogü-456,Tagishsimon,1,1
+297,488,Hoo man,Pasleim,1,1
+297,349,Hoo man,Jura1,1,1
+297,405,Hoo man,Marsupium,1,1
+298,435,Horcrux,MisterSynergy,1,1
+298,349,Horcrux,Jura1,1,1
+299,435,Hsivonen,MisterSynergy,1,1
+299,336,Hsivonen,Jklamo,1,1
+300,604,HughLilly,Tagishsimon,1,1
+301,349,Huldra,Jura1,1,1
+302,385,Hundsrose,Luitzen,2,2
+302,435,Hundsrose,MisterSynergy,1,1
+302,627,Hundsrose,TomT0m,1,1
+302,411,Hundsrose,Matěj Suchánek,1,1
+303,411,Husky,Matěj Suchánek,1,1
+303,588,Husky,Spinster,1,1
+303,349,Husky,Jura1,1,1
+304,349,Hwem,Jura1,1,1
+305,329,I wonder if someone's been doing maintenance work on this before.,Jc86035,1,1
+305,604,I wonder if someone's been doing maintenance work on this before.,Tagishsimon,1,1
+305,335,I wonder if someone's been doing maintenance work on this before.,Jheald,1,1
+307,604,Ideawipik,Tagishsimon,1,1
+308,349,Idylh,Jura1,1,1
+309,370,ImreSamu,Larske,1,1
+309,604,ImreSamu,Tagishsimon,1,1
+310,604,Inductiveload,Tagishsimon,8,8
+310,349,Inductiveload,Jura1,1,1
+310,551,Inductiveload,SAPA bdc,1,1
+310,435,Inductiveload,MisterSynergy,1,1
+311,488,Infovarius,Pasleim,4,4
+311,315,Infovarius,Islahaddow,1,1
+311,349,Infovarius,Jura1,12,12
+311,435,Infovarius,MisterSynergy,5,5
+311,440,Infovarius,Molarus,1,1
+311,663,Infovarius,Wesalius,1,1
+311,598,Infovarius,Succu,1,1
+311,604,Infovarius,Tagishsimon,9,9
+311,431,Infovarius,Mikey641,2,2
+311,411,Infovarius,Matěj Suchánek,4,4
+311,647,Infovarius,ValterVB,1,1
+311,655,Infovarius,Vladimir Alexiev,2,2
+311,508,Infovarius,QZanden,2,2
+311,336,Infovarius,Jklamo,1,1
+311,592,Infovarius,Steak,2,2
+311,478,Infovarius,Oravrattas,1,1
+311,564,Infovarius,SharkD,1,1
+311,575,Infovarius,Sjoerddebruin,1,1
+311,395,Infovarius,Mahir256,1,1
+311,429,Infovarius,Micru,1,1
+311,335,Infovarius,Jheald,1,1
+311,370,Infovarius,Larske,2,2
+311,369,Infovarius,Ladsgroup,1,1
+311,506,Infovarius,Prometheus720,1,1
+311,437,Infovarius,Moebeus,1,1
+311,616,Infovarius,Theklan,1,1
+311,639,Infovarius,TweetsFactsAndQueries,1,1
+311,513,Infovarius,Raccoon-sw,1,1
+311,491,Infovarius,Perohanych,1,1
+311,342,Infovarius,Jona,1,1
+311,677,Infovarius,YoavR,1,1
+311,516,Infovarius,Ralfalfa83,1,1
+312,604,Infrastruktur,Tagishsimon,3,3
+312,510,Infrastruktur,Quesotiotyo,1,1
+312,503,Infrastruktur,Pmt,1,1
+313,604,Innisfree987,Tagishsimon,1,1
+314,435,Innocent bystander,MisterSynergy,3,3
+314,349,Innocent bystander,Jura1,2,2
+314,411,Innocent bystander,Matěj Suchánek,5,5
+314,488,Innocent bystander,Pasleim,2,2
+314,577,Innocent bystander,Sky xe,1,1
+314,336,Innocent bystander,Jklamo,1,1
+314,461,Innocent bystander,Nikki,1,1
+314,639,Innocent bystander,TweetsFactsAndQueries,1,1
+315,349,Islahaddow,Jura1,1,1
+316,604,Itcfangye,Tagishsimon,1,1
+319,604,J budissin,Tagishsimon,1,1
+319,349,J budissin,Jura1,1,1
+321,395,Jagseer S Sidhu,Mahir256,1,1
+322,349,Jamez42,Jura1,1,1
+323,627,Jamzze,TomT0m,1,1
+323,349,Jamzze,Jura1,1,1
+325,411,Jane023,Matěj Suchánek,1,1
+325,604,Jane023,Tagishsimon,2,2
+326,411,Janezdrilc,Matěj Suchánek,1,1
+326,604,Janezdrilc,Tagishsimon,1,1
+327,488,Jarekt,Pasleim,4,4
+327,411,Jarekt,Matěj Suchánek,5,5
+327,598,Jarekt,Succu,1,1
+327,349,Jarekt,Jura1,4,4
+327,565,Jarekt,Shinnin,1,1
+327,645,Jarekt,VIGNERON,1,1
+327,604,Jarekt,Tagishsimon,7,7
+327,370,Jarekt,Larske,1,1
+327,575,Jarekt,Sjoerddebruin,1,1
+327,435,Jarekt,MisterSynergy,1,1
+327,385,Jarekt,Luitzen,2,2
+328,604,Jason.nlw,Tagishsimon,2,2
+328,349,Jason.nlw,Jura1,1,1
+329,604,Jc86035,Tagishsimon,3,3
+329,335,Jc86035,Jheald,1,1
+329,675,Jc86035,Yair rand,1,1
+329,435,Jc86035,MisterSynergy,1,1
+330,604,Jcornelius,Tagishsimon,1,1
+330,435,Jcornelius,MisterSynergy,1,1
+330,349,Jcornelius,Jura1,1,1
+331,604,Jean-Frédéric,Tagishsimon,2,2
+331,385,Jean-Frédéric,Luitzen,1,1
+331,435,Jean-Frédéric,MisterSynergy,1,1
+331,370,Jean-Frédéric,Larske,1,1
+332,604,JerryL2017,Tagishsimon,1,1
+333,627,Jetam2,TomT0m,1,1
+333,604,Jetam2,Tagishsimon,1,1
+334,604,Jhawkinson,Tagishsimon,1,1
+335,361,Jheald,Korg,1,1
+335,435,Jheald,MisterSynergy,10,10
+335,645,Jheald,VIGNERON,2,2
+335,411,Jheald,Matěj Suchánek,3,3
+335,655,Jheald,Vladimir Alexiev,1,1
+335,500,Jheald,Pigsonthewing,7,7
+335,604,Jheald,Tagishsimon,20,20
+335,482,Jheald,PKM,3,3
+335,370,Jheald,Larske,4,4
+335,627,Jheald,TomT0m,2,2
+335,580,Jheald,Smalyshev (WMF),2,2
+335,338,Jheald,Jneubert,1,1
+335,395,Jheald,Mahir256,2,2
+335,394,Jheald,Mahdimoqri,1,1
+335,647,Jheald,ValterVB,1,1
+335,349,Jheald,Jura1,6,6
+335,429,Jheald,Micru,1,1
+335,544,Jheald,Rotpunkt,1,1
+335,430,Jheald,Mike Peel,1,1
+335,445,Jheald,Multichill,1,1
+335,592,Jheald,Steak,1,1
+335,588,Jheald,Spinster,1,1
+335,385,Jheald,Luitzen,2,2
+335,639,Jheald,TweetsFactsAndQueries,4,4
+335,363,Jheald,Kozuch,1,1
+335,566,Jheald,Shisma,1,1
+335,583,Jheald,So9q,1,1
+335,461,Jheald,Nikki,1,1
+336,411,Jklamo,Matěj Suchánek,7,7
+336,488,Jklamo,Pasleim,1,1
+336,349,Jklamo,Jura1,5,5
+336,435,Jklamo,MisterSynergy,2,2
+336,577,Jklamo,Sky xe,1,1
+336,604,Jklamo,Tagishsimon,6,6
+336,692,Jklamo,ԱշոտՏՆՂ,1,1
+336,454,Jklamo,Naveenpf,1,1
+336,647,Jklamo,ValterVB,1,1
+336,656,Jklamo,Vojtěch Dostál,1,1
+336,602,Jklamo,Syced,1,1
+336,403,Jklamo,MarioGom,1,1
+336,639,Jklamo,TweetsFactsAndQueries,1,1
+336,370,Jklamo,Larske,1,1
+336,573,Jklamo,Simon Villeneuve,1,1
+337,604,Jmogs,Tagishsimon,1,1
+338,580,Jneubert,Smalyshev (WMF),1,1
+338,604,Jneubert,Tagishsimon,1,1
+338,349,Jneubert,Jura1,1,1
+339,370,John Cummings,Larske,1,1
+339,639,John Cummings,TweetsFactsAndQueries,1,1
+339,411,John Cummings,Matěj Suchánek,1,1
+339,604,John Cummings,Tagishsimon,4,4
+339,455,John Cummings,NavinoEvans,2,2
+339,675,John Cummings,Yair rand,1,1
+340,604,Jollywatt,Tagishsimon,1,1
+341,584,Jon Harald Søby,Solidest,1,1
+343,435,Jonathan Groß,MisterSynergy,1,1
+344,639,Jsamwrites,TweetsFactsAndQueries,1,1
+344,411,Jsamwrites,Matěj Suchánek,1,1
+344,616,Jsamwrites,Theklan,1,1
+344,500,Jsamwrites,Pigsonthewing,1,1
+344,435,Jsamwrites,MisterSynergy,1,1
+345,604,Jsoenyun,Tagishsimon,1,1
+346,604,Juandev,Tagishsimon,2,2
+346,370,Juandev,Larske,1,1
+346,349,Juandev,Jura1,3,3
+347,411,Julia.athen,Matěj Suchánek,1,1
+348,417,Jupitus Smart,Mduvekot,1,1
+348,368,Jupitus Smart,LZia (WMF),1,1
+349,370,Jura1,Larske,18,18
+349,533,Jura1,Richirikken,1,1
+349,625,Jura1,Tobias1984,2,2
+349,488,Jura1,Pasleim,8,8
+349,411,Jura1,Matěj Suchánek,25,25
+349,618,Jura1,Thibaut120094,1,1
+349,489,Jura1,Paucabot,2,2
+349,588,Jura1,Spinster,4,4
+349,647,Jura1,ValterVB,8,8
+349,552,Jura1,Sabbut,1,1
+349,673,Jura1,Xaris333,5,5
+349,435,Jura1,MisterSynergy,21,21
+349,627,Jura1,TomT0m,12,12
+349,604,Jura1,Tagishsimon,81,81
+349,433,Jura1,Mippzon,1,1
+349,692,Jura1,ԱշոտՏՆՂ,1,1
+349,508,Jura1,QZanden,3,3
+349,565,Jura1,Shinnin,1,1
+349,693,Jura1,ויקיג&#39;אנקי,1,1
+349,592,Jura1,Steak,10,10
+349,478,Jura1,Oravrattas,3,3
+349,564,Jura1,SharkD,2,2
+349,431,Jura1,Mikey641,1,1
+349,672,Jura1,XXN,1,1
+349,580,Jura1,Smalyshev (WMF),4,4
+349,395,Jura1,Mahir256,7,7
+349,624,Jura1,Tkarcher,1,1
+349,596,Jura1,Strakhov,3,3
+349,418,Jura1,MechQuester,1,1
+349,461,Jura1,Nikki,6,6
+349,405,Jura1,Marsupium,1,1
+349,658,Jura1,Walkerma,2,2
+349,515,Jura1,Rachmat04,1,1
+349,645,Jura1,VIGNERON,5,5
+349,445,Jura1,Multichill,2,2
+349,681,Jura1,Zanimum,2,2
+349,555,Jura1,Salgo60,2,2
+349,406,Jura1,MartinPoulter,1,1
+349,637,Jura1,Tubezlob,1,1
+349,668,Jura1,Wittylama,1,1
+349,354,Jura1,Kanashimi,1,1
+349,413,Jura1,Mbch331,2,2
+349,573,Jura1,Simon Villeneuve,4,4
+349,544,Jura1,Rotpunkt,1,1
+349,383,Jura1,Lucas Werkmeister (WMDE),1,1
+349,503,Jura1,Pmt,11,11
+349,639,Jura1,TweetsFactsAndQueries,5,5
+349,521,Jura1,Realworldobject,1,1
+349,566,Jura1,Shisma,4,4
+349,439,Jura1,Mohammad Hijjawi,1,1
+349,500,Jura1,Pigsonthewing,3,3
+349,427,Jura1,MichaelSchoenitzer,1,1
+349,603,Jura1,Symac,2,2
+349,365,Jura1,Krauss,1,1
+349,430,Jura1,Mike Peel,4,4
+349,387,Jura1,Lydia Pintscher (WMDE),1,1
+349,579,Jura1,Slowking4,1,1
+349,537,Jura1,Robby,1,1
+349,554,Jura1,Sahaquiel9102,1,1
+349,525,Jura1,Reem Al-Kashif,2,2
+349,595,Jura1,Strainu,1,1
+349,643,Jura1,Underlying lk,1,1
+349,657,Jura1,Vort,1,1
+349,385,Jura1,Luitzen,1,1
+349,676,Jura1,YanikB,2,2
+349,548,Jura1,S.A. Julio,1,1
+349,616,Jura1,Theklan,4,4
+349,437,Jura1,Moebeus,1,1
+349,402,Jura1,MargaretRDonald,2,2
+349,598,Jura1,Succu,1,1
+349,425,Jura1,Mfchris84,3,3
+349,421,Jura1,Meisam,1,1
+349,491,Jura1,Perohanych,1,1
+349,649,Jura1,Vdelavenne,1,1
+349,529,Jura1,René La contemporaine,1,1
+349,634,Jura1,Trade,2,2
+349,474,Jura1,Olaniyan Olushola,1,1
+349,458,Jura1,Newt713,1,1
+349,628,Jura1,Tomastvivlaren,1,1
+349,378,Jura1,Llywelyn2000,3,3
+349,374,Jura1,Levana Taylor,2,2
+349,650,Jura1,Vincent Tep,1,1
+349,477,Jura1,Ontweso,1,1
+349,380,Jura1,Loominade,1,1
+349,384,Jura1,Luckyz,3,3
+349,509,Jura1,QueryBeginner,1,1
+349,505,Jura1,Popperipopp,1,1
+349,646,Jura1,Vahurzpu,1,1
+349,576,Jura1,Skakkle,1,1
+349,423,Jura1,Memoriav-bdc,3,3
+349,635,Jura1,Trilotat,5,5
+349,352,Jura1,Kaizenify,1,1
+349,466,Jura1,Nonoumasy,1,1
+349,669,Jura1,Wolbo,2,2
+349,373,Jura1,Lepticed7,1,1
+349,620,Jura1,ThorbenDahlNrk,1,1
+349,361,Jura1,Korg,1,1
+349,449,Jura1,NMaia,2,2
+349,591,Jura1,Staph aureus,1,1
+349,495,Jura1,Petermr,2,2
+349,677,Jura1,YoavR,1,1
+349,593,Jura1,Stefan Kühn,1,1
+349,511,Jura1,Quimper200,1,1
+349,472,Jura1,Oa01,1,1
+349,688,Jura1,Π π π,1,1
+349,559,Jura1,Scarabocchio,1,1
+349,367,Jura1,LD,2,2
+349,656,Jura1,Vojtěch Dostál,1,1
+349,617,Jura1,Theredproject,1,1
+349,482,Jura1,PKM,1,1
+349,571,Jura1,Silva Selva,1,1
+349,562,Jura1,Sebastian Wallroth,1,1
+349,490,Jura1,Pere prlpz,1,1
+349,451,Jura1,Nashona,1,1
+349,475,Jura1,Olea,1,1
+349,648,Jura1,Vaticidalprophet,1,1
+349,597,Jura1,Streetmathematician,1,1
+350,411,KRLS,Matěj Suchánek,1,1
+351,604,KaMan,Tagishsimon,1,1
+353,488,Kaldari,Pasleim,1,1
+355,604,Katpatuka,Tagishsimon,1,1
+357,604,Kghbln,Tagishsimon,2,2
+357,370,Kghbln,Larske,2,2
+358,370,Kimdime,Larske,2,2
+358,604,Kimdime,Tagishsimon,1,1
+358,627,Kimdime,TomT0m,1,1
+359,604,Kirilloparma,Tagishsimon,1,1
+360,370,Kolja21,Larske,1,1
+361,435,Korg,MisterSynergy,1,1
+361,445,Korg,Multichill,1,1
+361,411,Korg,Matěj Suchánek,1,1
+361,604,Korg,Tagishsimon,1,1
+361,500,Korg,Pigsonthewing,1,1
+362,435,Kotz,MisterSynergy,1,1
+365,604,Krauss,Tagishsimon,1,1
+366,378,Ksarasola,Llywelyn2000,1,1
+366,639,Ksarasola,TweetsFactsAndQueries,1,1
+367,604,LD,Tagishsimon,2,2
+368,417,LZia (WMF),Mduvekot,1,1
+369,435,Ladsgroup,MisterSynergy,1,1
+370,604,Larske,Tagishsimon,50,50
+370,555,Larske,Salgo60,3,3
+370,668,Larske,Wittylama,1,1
+370,399,Larske,Manu1400,1,1
+370,627,Larske,TomT0m,3,3
+370,497,Larske,Phoebe,1,1
+370,435,Larske,MisterSynergy,6,6
+370,406,Larske,MartinPoulter,1,1
+370,624,Larske,Tkarcher,1,1
+370,500,Larske,Pigsonthewing,7,7
+370,429,Larske,Micru,1,1
+370,645,Larske,VIGNERON,1,1
+370,411,Larske,Matěj Suchánek,4,4
+370,372,Larske,Lea Lacroix (WMDE),1,1
+370,494,Larske,Peter coxhead,1,1
+370,598,Larske,Succu,2,2
+370,454,Larske,Naveenpf,1,1
+370,670,Larske,Wostr,1,1
+370,503,Larske,Pmt,3,3
+370,439,Larske,Mohammad Hijjawi,1,1
+370,592,Larske,Steak,4,4
+370,603,Larske,Symac,1,1
+370,673,Larske,Xaris333,5,5
+370,573,Larske,Simon Villeneuve,3,3
+370,412,Larske,Mauricio V. Genta,1,1
+370,482,Larske,PKM,2,2
+370,489,Larske,Paucabot,1,1
+370,385,Larske,Luitzen,2,2
+370,430,Larske,Mike Peel,1,1
+370,664,Larske,WikiJunkie,1,1
+370,634,Larske,Trade,3,3
+370,524,Larske,Redalert2fan,1,1
+370,554,Larske,Sahaquiel9102,1,1
+370,486,Larske,Pamputt,2,2
+370,402,Larske,MargaretRDonald,4,4
+370,531,Larske,RexxS,1,1
+370,635,Larske,Trilotat,3,3
+370,676,Larske,YanikB,1,1
+370,539,Larske,Robin van der Vliet,1,1
+370,442,Larske,MoonyTheDwarf,1,1
+370,649,Larske,Vdelavenne,1,1
+370,491,Larske,Perohanych,1,1
+370,434,Larske,Miraclepine,1,1
+370,493,Larske,Peter James,1,1
+370,596,Larske,Strakhov,1,1
+370,609,Larske,Tennii,1,1
+370,397,Larske,Maksim L.,1,1
+370,528,Larske,Renessaince,1,1
+370,690,Larske,Сидик из ПТУ,1,1
+370,384,Larske,Luckyz,2,2
+370,475,Larske,Olea,1,1
+370,502,Larske,Piotrus,1,1
+372,645,Lea Lacroix (WMDE),VIGNERON,1,1
+372,494,Lea Lacroix (WMDE),Peter coxhead,1,1
+372,598,Lea Lacroix (WMDE),Succu,1,1
+373,669,Lepticed7,Wolbo,1,1
+374,461,Levana Taylor,Nikki,1,1
+374,627,Levana Taylor,TomT0m,1,1
+375,604,Libcuri,Tagishsimon,1,1
+376,604,Lirazelf,Tagishsimon,1,1
+377,639,Liuxinyu970226,TweetsFactsAndQueries,1,1
+378,639,Llywelyn2000,TweetsFactsAndQueries,1,1
+378,411,Llywelyn2000,Matěj Suchánek,1,1
+378,604,Llywelyn2000,Tagishsimon,1,1
+379,604,Lombres,Tagishsimon,1,1
+380,575,Loominade,Sjoerddebruin,1,1
+380,604,Loominade,Tagishsimon,1,1
+382,604,LucaBiondi,Tagishsimon,1,1
+383,566,Lucas Werkmeister (WMDE),Shisma,1,1
+383,645,Lucas Werkmeister (WMDE),VIGNERON,1,1
+383,387,Lucas Werkmeister (WMDE),Lydia Pintscher (WMDE),1,1
+383,639,Lucas Werkmeister (WMDE),TweetsFactsAndQueries,1,1
+383,544,Lucas Werkmeister (WMDE),Rotpunkt,1,1
+383,604,Lucas Werkmeister (WMDE),Tagishsimon,1,1
+383,580,Lucas Werkmeister (WMDE),Smalyshev (WMF),1,1
+384,645,Luckyz,VIGNERON,1,1
+384,411,Luckyz,Matěj Suchánek,1,1
+384,604,Luckyz,Tagishsimon,2,2
+385,604,Luitzen,Tagishsimon,18,18
+385,627,Luitzen,TomT0m,3,3
+385,657,Luitzen,Vort,1,1
+385,406,Luitzen,MartinPoulter,2,2
+385,680,Luitzen,Zache,1,1
+385,527,Luitzen,Renamerr,1,1
+385,608,Luitzen,Techtonik,1,1
+385,425,Luitzen,Mfchris84,1,1
+385,645,Luitzen,VIGNERON,2,2
+385,496,Luitzen,Philshem,2,2
+385,435,Luitzen,MisterSynergy,4,4
+385,517,Luitzen,Rampion,1,1
+385,566,Luitzen,Shisma,1,1
+385,643,Luitzen,Underlying lk,1,1
+385,626,Luitzen,Tom.Reding,1,1
+385,673,Luitzen,Xaris333,1,1
+385,573,Luitzen,Simon Villeneuve,1,1
+385,635,Luitzen,Trilotat,1,1
+385,624,Luitzen,Tkarcher,1,1
+385,500,Luitzen,Pigsonthewing,2,2
+385,482,Luitzen,PKM,1,1
+385,549,Luitzen,S.ann.adams,1,1
+386,604,Luky001,Tagishsimon,1,1
+387,566,Lydia Pintscher (WMDE),Shisma,1,1
+387,645,Lydia Pintscher (WMDE),VIGNERON,1,1
+387,639,Lydia Pintscher (WMDE),TweetsFactsAndQueries,1,1
+387,430,Lydia Pintscher (WMDE),Mike Peel,1,1
+387,411,Lydia Pintscher (WMDE),Matěj Suchánek,1,1
+387,579,Lydia Pintscher (WMDE),Slowking4,1,1
+387,604,Lydia Pintscher (WMDE),Tagishsimon,1,1
+387,537,Lydia Pintscher (WMDE),Robby,1,1
+388,675,M2545,Yair rand,1,1
+388,627,M2545,TomT0m,1,1
+388,498,M2545,Piecesofuk,1,1
+390,604,MBH,Tagishsimon,1,1
+391,568,MKar,Shyamal,1,1
+394,604,Mahdimoqri,Tagishsimon,1,1
+394,435,Mahdimoqri,MisterSynergy,1,1
+395,411,Mahir256,Matěj Suchánek,1,1
+395,488,Mahir256,Pasleim,2,2
+395,604,Mahir256,Tagishsimon,5,5
+395,435,Mahir256,MisterSynergy,3,3
+395,500,Mahir256,Pigsonthewing,3,3
+395,645,Mahir256,VIGNERON,2,2
+395,476,Mahir256,OneMusicDream,1,1
+395,449,Mahir256,NMaia,1,1
+395,438,Mahir256,Mohammad,1,1
+395,616,Mahir256,Theklan,1,1
+397,528,Maksim L.,Renessaince,1,1
+397,435,Maksim L.,MisterSynergy,1,1
+398,604,Malte Hübner,Tagishsimon,1,1
+399,435,Manu1400,MisterSynergy,1,1
+401,604,Marcmiquel,Tagishsimon,1,1
+402,598,MargaretRDonald,Succu,2,2
+402,411,MargaretRDonald,Matěj Suchánek,1,1
+402,604,MargaretRDonald,Tagishsimon,10,10
+402,685,MargaretRDonald,"item
+}} --",1,1
+402,656,MargaretRDonald,Vojtěch Dostál,1,1
+403,627,MarioGom,TomT0m,1,1
+404,604,Markus Bärlocher,Tagishsimon,2,2
+405,411,Marsupium,Matěj Suchánek,1,1
+405,445,Marsupium,Multichill,1,1
+405,604,Marsupium,Tagishsimon,1,1
+406,639,MartinPoulter,TweetsFactsAndQueries,1,1
+406,488,MartinPoulter,Pasleim,2,2
+406,598,MartinPoulter,Succu,1,1
+406,461,MartinPoulter,Nikki,1,1
+406,411,MartinPoulter,Matěj Suchánek,1,1
+406,564,MartinPoulter,SharkD,2,2
+406,435,MartinPoulter,MisterSynergy,1,1
+406,604,MartinPoulter,Tagishsimon,2,2
+408,411,Masssly,Matěj Suchánek,2,2
+408,604,Masssly,Tagishsimon,1,1
+409,604,Mataopen,Tagishsimon,1,1
+410,604,Mateusz Konieczny,Tagishsimon,1,1
+411,645,Matěj Suchánek,VIGNERON,11,11
+411,500,Matěj Suchánek,Pigsonthewing,15,15
+411,588,Matěj Suchánek,Spinster,1,1
+411,625,Matěj Suchánek,Tobias1984,1,1
+411,488,Matěj Suchánek,Pasleim,6,6
+411,618,Matěj Suchánek,Thibaut120094,2,2
+411,489,Matěj Suchánek,Paucabot,3,3
+411,627,Matěj Suchánek,TomT0m,2,2
+411,429,Matěj Suchánek,Micru,2,2
+411,656,Matěj Suchánek,Vojtěch Dostál,3,3
+411,616,Matěj Suchánek,Theklan,6,6
+411,414,Matěj Suchánek,McSearch,3,3
+411,575,Matěj Suchánek,Sjoerddebruin,4,4
+411,663,Matěj Suchánek,Wesalius,1,1
+411,598,Matěj Suchánek,Succu,2,2
+411,431,Matěj Suchánek,Mikey641,4,4
+411,613,Matěj Suchánek,The Magical Septicorn,1,1
+411,692,Matěj Suchánek,ԱշոտՏՆՂ,1,1
+411,629,Matěj Suchánek,Totodu74,1,1
+411,577,Matěj Suchánek,Sky xe,2,2
+411,680,Matěj Suchánek,Zache,1,1
+411,435,Matěj Suchánek,MisterSynergy,8,8
+411,647,Matěj Suchánek,ValterVB,4,4
+411,655,Matěj Suchánek,Vladimir Alexiev,3,3
+411,604,Matěj Suchánek,Tagishsimon,19,19
+411,592,Matěj Suchánek,Steak,7,7
+411,508,Matěj Suchánek,QZanden,5,5
+411,469,Matěj Suchánek,Noux,1,1
+411,418,Matěj Suchánek,MechQuester,3,3
+411,669,Matěj Suchánek,Wolbo,2,2
+411,444,Matěj Suchánek,Mtmlan84,1,1
+411,445,Matěj Suchánek,Multichill,4,4
+411,677,Matěj Suchánek,YoavR,2,2
+411,501,Matěj Suchánek,Pintoch,2,2
+411,657,Matěj Suchánek,Vort,1,1
+411,672,Matěj Suchánek,XXN,1,1
+411,564,Matěj Suchánek,SharkD,2,2
+411,637,Matěj Suchánek,Tubezlob,1,1
+411,478,Matěj Suchánek,Oravrattas,1,1
+411,504,Matěj Suchánek,PokestarFan,1,1
+411,482,Matěj Suchánek,PKM,2,2
+411,602,Matěj Suchánek,Syced,3,3
+411,624,Matěj Suchánek,Tkarcher,1,1
+411,639,Matěj Suchánek,TweetsFactsAndQueries,3,3
+411,443,Matěj Suchánek,Mr. Ibrahem,1,1
+411,653,Matěj Suchánek,Visite fortuitement prolongée,2,2
+411,573,Matěj Suchánek,Simon Villeneuve,1,1
+411,465,Matěj Suchánek,NoInkling,1,1
+411,681,Matěj Suchánek,Zanimum,1,1
+411,539,Matěj Suchánek,Robin van der Vliet,1,1
+411,449,Matěj Suchánek,NMaia,1,1
+411,433,Matěj Suchánek,Mippzon,1,1
+411,691,Matěj Suchánek,Шмурак,1,1
+411,665,Matěj Suchánek,Wikidelo,1,1
+411,660,Matěj Suchánek,Waterced,1,1
+411,521,Matěj Suchánek,Realworldobject,1,1
+411,566,Matěj Suchánek,Shisma,1,1
+411,673,Matěj Suchánek,Xaris333,2,2
+411,457,Matěj Suchánek,Nesnera,1,1
+411,468,Matěj Suchánek,NotARabbit,1,1
+411,439,Matěj Suchánek,Mohammad Hijjawi,1,1
+411,430,Matěj Suchánek,Mike Peel,2,2
+411,580,Matěj Suchánek,Smalyshev (WMF),1,1
+411,579,Matěj Suchánek,Slowking4,1,1
+411,537,Matěj Suchánek,Robby,1,1
+411,596,Matěj Suchánek,Strakhov,1,1
+411,632,Matěj Suchánek,Tpt,1,1
+411,635,Matěj Suchánek,Trilotat,2,2
+411,527,Matěj Suchánek,Renamerr,1,1
+411,662,Matěj Suchánek,Wdrupal,1,1
+413,637,Mbch331,Tubezlob,1,1
+414,604,McSearch,Tagishsimon,2,2
+415,604,Mcptrad,Tagishsimon,1,1
+416,645,Mdmahir,VIGNERON,1,1
+418,488,MechQuester,Pasleim,1,1
+418,461,MechQuester,Nikki,1,1
+419,508,MechQuesterBot,QZanden,1,1
+420,604,Meingbg,Tagishsimon,1,1
+422,604,Melmann,Tagishsimon,1,1
+423,645,Memoriav-bdc,VIGNERON,1,1
+424,604,Metrophil,Tagishsimon,1,1
+425,639,Mfchris84,TweetsFactsAndQueries,1,1
+425,604,Mfchris84,Tagishsimon,1,1
+427,639,MichaelSchoenitzer,TweetsFactsAndQueries,1,1
+429,596,Micru,Strakhov,1,1
+429,435,Micru,MisterSynergy,1,1
+429,627,Micru,TomT0m,1,1
+429,604,Micru,Tagishsimon,2,2
+430,435,Mike Peel,MisterSynergy,3,3
+430,575,Mike Peel,Sjoerddebruin,1,1
+430,604,Mike Peel,Tagishsimon,5,5
+430,573,Mike Peel,Simon Villeneuve,1,1
+430,579,Mike Peel,Slowking4,1,1
+430,537,Mike Peel,Robby,1,1
+431,488,Mikey641,Pasleim,1,1
+431,435,Mikey641,MisterSynergy,2,2
+431,647,Mikey641,ValterVB,1,1
+431,655,Mikey641,Vladimir Alexiev,1,1
+431,565,Mikey641,Shinnin,1,1
+431,604,Mikey641,Tagishsimon,1,1
+432,604,Mill 1,Tagishsimon,2,2
+432,510,Mill 1,Quesotiotyo,2,2
+433,435,Mippzon,MisterSynergy,1,1
+434,604,Miraclepine,Tagishsimon,2,2
+435,592,MisterSynergy,Steak,22,22
+435,627,MisterSynergy,TomT0m,10,10
+435,604,MisterSynergy,Tagishsimon,22,22
+435,488,MisterSynergy,Pasleim,3,3
+435,440,MisterSynergy,Molarus,1,1
+435,663,MisterSynergy,Wesalius,1,1
+435,525,MisterSynergy,Reem Al-Kashif,1,1
+435,558,MisterSynergy,Saqib,1,1
+435,563,MisterSynergy,SevenGrader,1,1
+435,500,MisterSynergy,Pigsonthewing,12,12
+435,596,MisterSynergy,Strakhov,2,2
+435,553,MisterSynergy,Sadads,1,1
+435,647,MisterSynergy,ValterVB,4,4
+435,655,MisterSynergy,Vladimir Alexiev,2,2
+435,692,MisterSynergy,ԱշոտՏՆՂ,1,1
+435,508,MisterSynergy,QZanden,2,2
+435,672,MisterSynergy,XXN,1,1
+435,564,MisterSynergy,SharkD,3,3
+435,504,MisterSynergy,PokestarFan,1,1
+435,461,MisterSynergy,Nikki,2,2
+435,478,MisterSynergy,Oravrattas,1,1
+435,645,MisterSynergy,VIGNERON,2,2
+435,681,MisterSynergy,Zanimum,1,1
+435,673,MisterSynergy,Xaris333,9,9
+435,555,MisterSynergy,Salgo60,1,1
+435,589,MisterSynergy,Ssola,1,1
+435,639,MisterSynergy,TweetsFactsAndQueries,1,1
+435,445,MisterSynergy,Multichill,1,1
+435,580,MisterSynergy,Smalyshev (WMF),2,2
+435,482,MisterSynergy,PKM,2,2
+435,697,MisterSynergy,軽快,1,1
+435,481,MisterSynergy,Outriggr,1,1
+435,635,MisterSynergy,Trilotat,2,2
+435,573,MisterSynergy,Simon Villeneuve,2,2
+435,562,MisterSynergy,Sebastian Wallroth,1,1
+435,503,MisterSynergy,Pmt,1,1
+435,669,MisterSynergy,Wolbo,1,1
+435,693,MisterSynergy,ויקיג&#39;אנקי,1,1
+435,583,MisterSynergy,So9q,1,1
+435,532,MisterSynergy,Richard Arthur Norton (1958- ),1,1
+435,528,MisterSynergy,Renessaince,1,1
+435,519,MisterSynergy,Raymond,1,1
+438,604,Mohammad,Tagishsimon,1,1
+439,604,Mohammad Hijjawi,Tagishsimon,3,3
+440,488,Molarus,Pasleim,1,1
+440,663,Molarus,Wesalius,1,1
+442,604,MoonyTheDwarf,Tagishsimon,1,1
+445,565,Multichill,Shinnin,1,1
+445,488,Multichill,Pasleim,1,1
+445,653,Multichill,Visite fortuitement prolongée,1,1
+445,580,Multichill,Smalyshev (WMF),1,1
+445,639,Multichill,TweetsFactsAndQueries,1,1
+445,627,Multichill,TomT0m,1,1
+445,604,Multichill,Tagishsimon,3,3
+445,592,Multichill,Steak,1,1
+445,637,Multichill,Tubezlob,1,1
+447,604,Mzajac,Tagishsimon,1,1
+448,500,Máté,Pigsonthewing,1,1
+449,539,NMaia,Robin van der Vliet,1,1
+449,604,NMaia,Tagishsimon,2,2
+450,604,Naseweis520,Tagishsimon,1,1
+452,604,Nat965,Tagishsimon,1,1
+453,604,Nate Wessel,Tagishsimon,1,1
+454,647,Naveenpf,ValterVB,1,1
+455,604,NavinoEvans,Tagishsimon,1,1
+458,627,Newt713,TomT0m,1,1
+458,604,Newt713,Tagishsimon,1,1
+459,604,Nicereddy,Tagishsimon,3,3
+460,604,NicoV,Tagishsimon,1,1
+461,604,Nikki,Tagishsimon,3,3
+461,564,Nikki,SharkD,1,1
+461,592,Nikki,Steak,1,1
+461,625,Nikki,Tobias1984,1,1
+461,488,Nikki,Pasleim,1,1
+461,486,Nikki,Pamputt,1,1
+461,525,Nikki,Reem Al-Kashif,2,2
+461,673,Nikki,Xaris333,1,1
+461,639,Nikki,TweetsFactsAndQueries,1,1
+462,604,Nikoladelikatesla,Tagishsimon,1,1
+464,604,Niterurea,Tagishsimon,1,1
+466,656,Nonoumasy,Vojtěch Dostál,1,1
+467,604,NoonIcarus,Tagishsimon,1,1
+469,645,Noux,VIGNERON,1,1
+471,498,Nthep,Piecesofuk,1,1
+472,604,Oa01,Tagishsimon,1,1
+475,604,Olea,Tagishsimon,2,2
+475,505,Olea,Popperipopp,1,1
+475,656,Olea,Vojtěch Dostál,1,1
+476,604,OneMusicDream,Tagishsimon,1,1
+476,500,OneMusicDream,Pigsonthewing,1,1
+478,500,Oravrattas,Pigsonthewing,1,1
+478,607,Oravrattas,Tdombos,1,1
+478,604,Oravrattas,Tagishsimon,1,1
+478,627,Oravrattas,TomT0m,1,1
+478,503,Oravrattas,Pmt,1,1
+479,604,Oronsay,Tagishsimon,1,1
+480,604,Ortisa,Tagishsimon,1,1
+481,604,Outriggr,Tagishsimon,1,1
+482,604,PKM,Tagishsimon,6,6
+482,500,PKM,Pigsonthewing,1,1
+482,627,PKM,TomT0m,1,1
+484,604,Pablohn6,Tagishsimon,1,1
+486,604,Pamputt,Tagishsimon,1,1
+486,627,Pamputt,TomT0m,1,1
+487,604,Pandabear de,Tagishsimon,2,2
+488,588,Pasleim,Spinster,1,1
+488,641,Pasleim,UV,1,1
+488,625,Pasleim,Tobias1984,2,2
+488,674,Pasleim,Xmlizer,1,1
+488,500,Pasleim,Pigsonthewing,4,4
+488,663,Pasleim,Wesalius,2,2
+488,592,Pasleim,Steak,4,4
+488,627,Pasleim,TomT0m,1,1
+488,604,Pasleim,Tagishsimon,3,3
+488,616,Pasleim,Theklan,1,1
+488,598,Pasleim,Succu,2,2
+488,613,Pasleim,The Magical Septicorn,1,1
+488,508,Pasleim,QZanden,1,1
+488,693,Pasleim,ויקיג&#39;אנקי,1,1
+488,677,Pasleim,YoavR,1,1
+488,672,Pasleim,XXN,1,1
+488,504,Pasleim,PokestarFan,1,1
+488,645,Pasleim,VIGNERON,2,2
+488,639,Pasleim,TweetsFactsAndQueries,2,2
+488,637,Pasleim,Tubezlob,1,1
+488,691,Pasleim,Шмурак,1,1
+488,643,Pasleim,Underlying lk,1,1
+489,604,Paucabot,Tagishsimon,1,1
+490,604,Pere prlpz,Tagishsimon,1,1
+492,604,Peteforsyth,Tagishsimon,2,2
+494,598,Peter coxhead,Succu,1,1
+495,604,Petermr,Tagishsimon,1,1
+495,592,Petermr,Steak,1,1
+496,604,Philshem,Tagishsimon,1,1
+497,604,Phoebe,Tagishsimon,1,1
+498,669,Piecesofuk,Wolbo,1,1
+498,604,Piecesofuk,Tagishsimon,1,1
+499,604,Pietro,Tagishsimon,1,1
+500,588,Pigsonthewing,Spinster,1,1
+500,627,Pigsonthewing,TomT0m,6,6
+500,629,Pigsonthewing,Totodu74,1,1
+500,598,Pigsonthewing,Succu,2,2
+500,639,Pigsonthewing,TweetsFactsAndQueries,1,1
+500,647,Pigsonthewing,ValterVB,1,1
+500,508,Pigsonthewing,QZanden,1,1
+500,565,Pigsonthewing,Shinnin,1,1
+500,645,Pigsonthewing,VIGNERON,4,4
+500,604,Pigsonthewing,Tagishsimon,21,21
+500,575,Pigsonthewing,Sjoerddebruin,1,1
+500,665,Pigsonthewing,Wikidelo,1,1
+500,664,Pigsonthewing,WikiJunkie,1,1
+500,531,Pigsonthewing,RexxS,1,1
+500,620,Pigsonthewing,ThorbenDahlNrk,1,1
+501,656,Pintoch,Vojtěch Dostál,1,1
+501,508,Pintoch,QZanden,1,1
+502,604,Piotrus,Tagishsimon,3,3
+503,604,Pmt,Tagishsimon,16,16
+503,639,Pmt,TweetsFactsAndQueries,1,1
+503,647,Pmt,ValterVB,1,1
+503,505,Pmt,Popperipopp,1,1
+503,635,Pmt,Trilotat,1,1
+503,597,Pmt,Streetmathematician,1,1
+508,655,QZanden,Vladimir Alexiev,1,1
+508,604,QZanden,Tagishsimon,1,1
+508,565,QZanden,Shinnin,1,1
+508,647,QZanden,ValterVB,1,1
+508,592,QZanden,Steak,1,1
+508,657,QZanden,Vort,1,1
+508,564,QZanden,SharkD,1,1
+508,639,QZanden,TweetsFactsAndQueries,1,1
+510,604,Quesotiotyo,Tagishsimon,4,4
+511,604,Quimper200,Tagishsimon,1,1
+512,604,RAN,Tagishsimon,1,1
+514,624,Rachel Helps (BYU),Tkarcher,1,1
+515,604,Rachmat04,Tagishsimon,1,1
+517,604,Rampion,Tagishsimon,1,1
+518,604,Rasinj,Tagishsimon,1,1
+520,604,Rboatright,Tagishsimon,1,1
+522,573,Reason&#38;Squalor,Simon Villeneuve,1,1
+522,604,Reason&#38;Squalor,Tagishsimon,2,2
+523,604,Recherchedienst,Tagishsimon,1,1
+524,604,Redalert2fan,Tagishsimon,1,1
+528,604,Renessaince,Tagishsimon,1,1
+530,604,Reseletti,Tagishsimon,1,1
+531,578,RexxS,SlimVirgin,1,1
+533,604,Richirikken,Tagishsimon,1,1
+536,604,Rob Lowe - Smartify,Tagishsimon,1,1
+537,579,Robby,Slowking4,1,1
+537,604,Robby,Tagishsimon,1,1
+538,604,Robertsilen,Tagishsimon,1,1
+539,645,Robin van der Vliet,VIGNERON,1,1
+539,565,Robin van der Vliet,Shinnin,1,1
+540,604,Robotje,Tagishsimon,1,1
+542,604,Romulanus,Tagishsimon,2,2
+543,574,Rotideypoc41352,SixTwoEight,1,1
+544,604,Rotpunkt,Tagishsimon,2,2
+544,580,Rotpunkt,Smalyshev (WMF),1,1
+545,645,Roy17,VIGNERON,1,1
+546,604,Rrrrraaaa,Tagishsimon,1,1
+547,604,RémyPHP,Tagishsimon,1,1
+551,604,SAPA bdc,Tagishsimon,1,1
+553,604,Sadads,Tagishsimon,1,1
+555,604,Salgo60,Tagishsimon,2,2
+556,604,Sander.v.Ginkel,Tagishsimon,1,1
+556,647,Sander.v.Ginkel,ValterVB,1,1
+560,604,Schlurcher,Tagishsimon,1,1
+562,604,Sebastian Wallroth,Tagishsimon,1,1
+564,575,SharkD,Sjoerddebruin,1,1
+564,645,SharkD,VIGNERON,1,1
+565,637,Shinnin,Tubezlob,1,1
+565,677,Shinnin,YoavR,2,2
+565,645,Shinnin,VIGNERON,1,1
+565,683,Shinnin,billinghurst,1,1
+565,604,Shinnin,Tagishsimon,2,2
+566,645,Shisma,VIGNERON,1,1
+566,639,Shisma,TweetsFactsAndQueries,1,1
+566,604,Shisma,Tagishsimon,3,3
+567,604,Shushugah,Tagishsimon,1,1
+571,604,Silva Selva,Tagishsimon,1,1
+573,604,Simon Villeneuve,Tagishsimon,10,10
+573,647,Simon Villeneuve,ValterVB,1,1
+573,627,Simon Villeneuve,TomT0m,3,3
+575,616,Sjoerddebruin,Theklan,1,1
+575,592,Sjoerddebruin,Steak,1,1
+575,647,Sjoerddebruin,ValterVB,1,1
+575,645,Sjoerddebruin,VIGNERON,1,1
+575,602,Sjoerddebruin,Syced,1,1
+577,604,Sky xe,Tagishsimon,1,1
+579,604,Slowking4,Tagishsimon,1,1
+580,604,Smalyshev (WMF),Tagishsimon,2,2
+581,604,Snaevar,Tagishsimon,1,1
+583,692,So9q,ԱշոտՏՆՂ,1,1
+583,604,So9q,Tagishsimon,6,6
+583,693,So9q,ויקיג&#39;אנקי,1,1
+583,592,So9q,Steak,1,1
+583,639,So9q,TweetsFactsAndQueries,1,1
+583,696,So9q,大诺史,1,1
+584,604,Solidest,Tagishsimon,1,1
+585,604,Sophivorus,Tagishsimon,1,1
+587,646,Sphilbrick,Vahurzpu,1,1
+588,647,Spinster,ValterVB,1,1
+588,604,Spinster,Tagishsimon,1,1
+588,627,Spinster,TomT0m,1,1
+590,604,StanProg,Tagishsimon,2,2
+592,627,Steak,TomT0m,3,3
+592,663,Steak,Wesalius,1,1
+592,647,Steak,ValterVB,2,2
+592,639,Steak,TweetsFactsAndQueries,1,1
+592,604,Steak,Tagishsimon,16,16
+592,635,Steak,Trilotat,1,1
+592,693,Steak,ויקיג&#39;אנקי,1,1
+592,645,Steak,VIGNERON,1,1
+594,604,Steffenschneider123,Tagishsimon,1,1
+596,604,Strakhov,Tagishsimon,3,3
+597,604,Streetmathematician,Tagishsimon,2,2
+597,648,Streetmathematician,Vaticidalprophet,1,1
+598,616,Succu,Theklan,1,1
+598,629,Succu,Totodu74,1,1
+598,639,Succu,TweetsFactsAndQueries,1,1
+600,604,Susannaanas,Tagishsimon,1,1
+601,604,Swicher,Tagishsimon,1,1
+602,645,Syced,VIGNERON,1,1
+602,604,Syced,Tagishsimon,3,3
+604,627,Tagishsimon,TomT0m,17,17
+604,647,Tagishsimon,ValterVB,3,3
+604,692,Tagishsimon,ԱշոտՏՆՂ,2,2
+604,625,Tagishsimon,Tobias1984,1,1
+604,669,Tagishsimon,Wolbo,6,6
+604,668,Tagishsimon,Wittylama,2,2
+604,630,Tagishsimon,Touam,4,4
+604,624,Tagishsimon,Tkarcher,1,1
+604,629,Tagishsimon,Totodu74,1,1
+604,683,Tagishsimon,billinghurst,2,2
+604,663,Tagishsimon,Wesalius,1,1
+604,670,Tagishsimon,Wostr,1,1
+604,660,Tagishsimon,Waterced,1,1
+604,636,Tagishsimon,Tsaorin,1,1
+604,645,Tagishsimon,VIGNERON,2,2
+604,673,Tagishsimon,Xaris333,14,14
+604,640,Tagishsimon,U+1F360,1,1
+604,611,Tagishsimon,Thadguidry,1,1
+604,616,Tagishsimon,Theklan,10,10
+604,680,Tagishsimon,Zache,1,1
+604,643,Tagishsimon,Underlying lk,4,4
+604,635,Tagishsimon,Trilotat,16,16
+604,639,Tagishsimon,TweetsFactsAndQueries,6,6
+604,623,Tagishsimon,Titodutta,1,1
+604,667,Tagishsimon,Wikipeter-HH,1,1
+604,619,Tagishsimon,Thibdx,1,1
+604,657,Tagishsimon,Vort,1,1
+604,621,Tagishsimon,Thsmi002,1,1
+604,614,Tagishsimon,TheDJ,1,1
+604,626,Tagishsimon,Tom.Reding,1,1
+604,653,Tagishsimon,Visite fortuitement prolongée,2,2
+604,677,Tagishsimon,YoavR,2,2
+604,664,Tagishsimon,WikiJunkie,3,3
+604,634,Tagishsimon,Trade,4,4
+604,676,Tagishsimon,YanikB,4,4
+604,656,Tagishsimon,Vojtěch Dostál,1,1
+604,631,Tagishsimon,Tounoki,1,1
+604,649,Tagishsimon,Vdelavenne,1,1
+604,693,Tagishsimon,ויקיג&#39;אנקי,2,2
+604,685,Tagishsimon,"item
+}} --",1,1
+604,696,Tagishsimon,大诺史,1,1
+604,637,Tagishsimon,Tubezlob,1,1
+604,620,Tagishsimon,ThorbenDahlNrk,1,1
+604,617,Tagishsimon,Theredproject,1,1
+604,638,Tagishsimon,Tuga1143,1,1
+604,606,Tagishsimon,Tcp-ip,1,1
+604,605,Tagishsimon,Takhirgeran Umar,1,1
+604,684,Tagishsimon,clickhere21,1,1
+604,679,Tagishsimon,Zabe,1,1
+604,671,Tagishsimon,Wsslr,1,1
+604,644,Tagishsimon,User000name,1,1
+604,661,Tagishsimon,Watty62,1,1
+604,648,Tagishsimon,Vaticidalprophet,1,1
+614,643,TheDJ,Underlying lk,1,1
+616,627,Theklan,TomT0m,2,2
+616,639,Theklan,TweetsFactsAndQueries,3,3
+616,645,Theklan,VIGNERON,1,1
+625,641,Tobias1984,UV,1,1
+627,669,TomT0m,Wolbo,1,1
+627,636,TomT0m,Tsaorin,1,1
+627,687,TomT0m,Ελλίντερεστ,1,1
+627,673,TomT0m,Xaris333,1,1
+627,670,TomT0m,Wostr,1,1
+627,647,TomT0m,ValterVB,1,1
+627,684,TomT0m,clickhere21,1,1
+627,678,TomT0m,Yupik,1,1
+628,639,Tomastvivlaren,TweetsFactsAndQueries,1,1
+632,669,Tpt,Wolbo,1,1
+632,645,Tpt,VIGNERON,1,1
+635,639,Trilotat,TweetsFactsAndQueries,1,1
+639,669,TweetsFactsAndQueries,Wolbo,1,1
+639,647,TweetsFactsAndQueries,ValterVB,1,1
+639,645,TweetsFactsAndQueries,VIGNERON,2,2
+639,691,TweetsFactsAndQueries,Шмурак,1,1
+645,647,VIGNERON,ValterVB,1,1
+645,673,VIGNERON,Xaris333,1,1
+645,655,VIGNERON,Vladimir Alexiev,1,1
+645,669,VIGNERON,Wolbo,2,2
+646,673,Vahurzpu,Xaris333,1,1
+647,655,ValterVB,Vladimir Alexiev,1,1
